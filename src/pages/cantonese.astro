@@ -1,0 +1,148 @@
+---
+// 粤语学习更新：从每日译文里自动收集的粤语 / 港式表达。
+// 数据由 ~/feed-digest/translate.py 每天写入 src/data/cantonese.json，这个页面只负责展示。
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import entries from '../data/cantonese.json';
+
+type Entry = {
+	yue: string; trad?: string; jyutping?: string; mandarin?: string; note?: string;
+	example?: string; example_zh?: string; feed?: string; title?: string; link?: string;
+	day: string; seen?: string[];
+};
+
+const all = (entries as Entry[]).filter((e) => e && e.yue && e.day);
+const byDay = new Map<string, Entry[]>();
+for (const e of all) {
+	if (!byDay.has(e.day)) byDay.set(e.day, []);
+	byDay.get(e.day)!.push(e);
+}
+const days = [...byDay.keys()].sort().reverse();
+const latest = days[0] ?? '';
+const safeLink = (u?: string) => (u && u.startsWith('https://') ? u : '');
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title="粤语学习更新" description="从每日译文里收集的粤语和港式表达：粤拼、普通话意思、原文例句。" />
+		<style>
+			main { width: 860px; }
+			.lead { color: rgb(var(--gray)); margin: 0 0 1.5rem; font-size: 0.95em; }
+			.tools { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 0 0 2rem; }
+			.tools input[type='search'] {
+				flex: 1 1 16rem; min-width: 0; font: inherit; font-size: 16px; padding: 0.55rem 0.8rem;
+				border: 1px solid rgb(var(--gray-light)); border-radius: 8px; background: #fff;
+			}
+			.tools input[type='search']:focus { outline: 2px solid rgb(var(--accent)); outline-offset: 1px; }
+			.tools label { display: flex; gap: 0.4rem; align-items: center; font-size: 0.85em; color: rgb(var(--gray-dark)); cursor: pointer; white-space: nowrap; }
+			.day { margin: 2.5rem 0 0.75rem; font-size: 1.1em; color: rgb(var(--gray-dark)); border-bottom: 1px solid rgb(var(--gray-light)); padding-bottom: 0.4rem; }
+			.day span { color: rgb(var(--gray)); font-weight: 400; font-size: 0.85em; margin-left: 0.5rem; }
+			ol { list-style: none; margin: 0; padding: 0; }
+			.entry { padding: 1rem 0 1.1rem; border-bottom: 1px solid rgb(var(--gray-light)); }
+			.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.8rem; }
+			.word { font-size: 1.45em; font-weight: 700; color: rgb(var(--black)); line-height: 1.2; }
+			.trad { color: rgb(var(--gray)); font-size: 0.95em; }
+			.jp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; color: rgb(var(--accent)); background: rgba(35, 55, 255, 0.07); padding: 0.1rem 0.45rem; border-radius: 4px; }
+			.seen { font-size: 0.75em; color: rgb(var(--gray)); }
+			.meaning { margin: 0.35rem 0 0; font-size: 1em; }
+			.note { margin: 0.2rem 0 0; font-size: 0.85em; color: rgb(var(--gray)); }
+			.ex { margin: 0.6rem 0 0; padding: 0.5rem 0.8rem; border-left: 3px solid rgb(var(--gray-light)); font-size: 0.85em; line-height: 1.6; }
+			.ex p { margin: 0; }
+			.ex .zh { color: rgb(var(--gray)); margin-top: 0.2rem; }
+			.src { margin: 0.45rem 0 0; font-size: 0.75em; color: rgb(var(--gray)); overflow-wrap: anywhere; }
+			.quiz .meaning, .quiz .note, .quiz .ex .zh { filter: blur(6px); cursor: pointer; transition: filter 0.15s; user-select: none; }
+			.quiz .entry.open .meaning, .quiz .entry.open .note, .quiz .entry.open .ex .zh { filter: none; user-select: auto; }
+			.empty { padding: 2rem 0; color: rgb(var(--gray)); }
+			@media (prefers-reduced-motion: reduce) { .quiz .meaning { transition: none; } }
+			@media (max-width: 720px) { .word { font-size: 1.25em; } }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>粤语学习更新</h1>
+			<p class="lead">
+				从每日译文里收集的粤语和港式表达，每天早上 8:00 前更新。
+				{all.length > 0 && <>共 {all.length} 条，最近更新 {latest}。</>}
+				粤拼由翻译时自动标注，偶有出入，以字典为准。
+			</p>
+
+			{all.length === 0 ? (
+				<p class="empty">还没有收集到粤语表达。明早的每日译文里出现粤语文章后，这里会自动出现第一批。</p>
+			) : (
+				<>
+					<div class="tools">
+						<input id="q" type="search" placeholder="搜粤语、粤拼或普通话意思，例如：蟹货、haai5、被套" aria-label="搜索表达" />
+						<label><input id="quiz" type="checkbox" /> 遮住释义自测（点一下显示）</label>
+					</div>
+					<div id="list">
+						{days.map((d) => (
+							<section class="group" data-day={d}>
+								<h2 class="day">{d}<span>新增 {byDay.get(d)!.length} 条</span></h2>
+								<ol>
+									{byDay.get(d)!.map((e) => (
+										<li class="entry" data-text={[e.yue, e.trad, e.jyutping, e.mandarin, e.note, e.example, e.example_zh].join(' ').toLowerCase()}>
+											<div class="head">
+												<span class="word">{e.yue}</span>
+												{e.trad && e.trad !== e.yue && <span class="trad">{e.trad}</span>}
+												{e.jyutping && <span class="jp">{e.jyutping}</span>}
+												{e.seen && e.seen.length > 1 && <span class="seen">出现过 {e.seen.length} 天</span>}
+											</div>
+											{e.mandarin && <p class="meaning">{e.mandarin}</p>}
+											{e.note && <p class="note">{e.note}</p>}
+											{e.example && (
+												<div class="ex">
+													<p>{e.example}</p>
+													{e.example_zh && <p class="zh">{e.example_zh}</p>}
+												</div>
+											)}
+											<p class="src">
+												出自 {e.feed}
+												{safeLink(e.link) ? <a href={safeLink(e.link)} rel="nofollow noopener">《{e.title}》</a> : <>《{e.title}》</>}
+												 · <a href={`/blog/${e.day}/`}>当天译文</a>
+											</p>
+										</li>
+									))}
+								</ol>
+							</section>
+						))}
+					</div>
+					<p id="none" class="empty" hidden>没有找到匹配的表达。</p>
+				</>
+			)}
+		</main>
+		<Footer />
+		<script>
+			{
+				const q = document.getElementById('q') as HTMLInputElement | null;
+				const quiz = document.getElementById('quiz') as HTMLInputElement | null;
+				const list = document.getElementById('list');
+				const none = document.getElementById('none');
+				const filter = () => {
+					const term = (q?.value || '').trim().toLowerCase();
+					let shown = 0;
+					document.querySelectorAll<HTMLElement>('.group').forEach((g) => {
+						let n = 0;
+						g.querySelectorAll<HTMLElement>('.entry').forEach((li) => {
+							const hit = !term || (li.dataset.text || '').includes(term);
+							li.hidden = !hit;
+							if (hit) n++;
+						});
+						g.hidden = n === 0;
+						shown += n;
+					});
+					if (none) none.hidden = shown > 0;
+				};
+				q?.addEventListener('input', filter);
+				quiz?.addEventListener('change', () => list?.classList.toggle('quiz', quiz.checked));
+				list?.addEventListener('click', (ev) => {
+					if (!list.classList.contains('quiz')) return;
+					const li = (ev.target as HTMLElement).closest('.entry');
+					if (li && !(ev.target as HTMLElement).closest('a')) li.classList.toggle('open');
+				});
+			}
+		</script>
+	</body>
+</html>
