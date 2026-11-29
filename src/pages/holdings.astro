@@ -1,0 +1,167 @@
+---
+// 抄作业持仓表：James Wong 和 執鞭之士 在博客里写到的每一笔买卖，按股票汇总。
+// 数据由 ~/feed-digest/holdings.py 写入 src/data/trades.json，这个页面只负责展示和汇总。
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import trades from '../data/trades.json';
+
+type Trade = {
+	blogger: string; date: string; action: string; name: string; stock?: string; code?: string;
+	price: number; qty?: number | null; qty_change_pct?: number | null; avg_cost?: number | null; note?: string; link?: string;
+};
+const JW = 'James Wong on Money';
+const WHIP = '執鞭之士';
+const all = (trades as Trade[]).filter((t) => t && t.date && typeof t.price === 'number');
+const isBuy = (a: string) => a === '买入' || a === '增持';
+const isSell = (a: string) => a === '减持' || a === '卖出' || a === '清仓';
+const keyOf = (t: Trade) => t.code || t.stock || t.name;
+
+type Side = { last?: Trade; buyAvg?: number; buyN: number; net?: number; avgCost?: number; closed: boolean };
+function side(list: Trade[]): Side | undefined {
+	if (!list.length) return undefined;
+	const s = [...list].sort((a, b) => b.date.localeCompare(a.date));
+	const buys = s.filter((t) => isBuy(t.action));
+	const withQty = buys.filter((t) => t.qty);
+	const q = withQty.reduce((n, t) => n + (t.qty || 0), 0);
+	const buyAvg = q ? withQty.reduce((n, t) => n + t.price * (t.qty || 0), 0) / q
+		: buys.length ? buys.reduce((n, t) => n + t.price, 0) / buys.length : undefined;
+	const hasQty = s.some((t) => t.qty);
+	const net = hasQty ? s.reduce((n, t) => n + (isBuy(t.action) ? 1 : isSell(t.action) ? -1 : 0) * (t.qty || 0), 0) : undefined;
+	const avgCost = s.find((t) => t.avg_cost)?.avg_cost ?? undefined;
+	return { last: s[0], buyAvg, buyN: buys.length, net, avgCost, closed: s[0].action === '清仓' };
+}
+
+const groups = new Map<string, Trade[]>();
+for (const t of all) {
+	const k = keyOf(t);
+	if (!groups.has(k)) groups.set(k, []);
+	groups.get(k)!.push(t);
+}
+const rows = [...groups.entries()].map(([k, list]) => {
+	const jw = side(list.filter((t) => t.blogger === JW));
+	const wh = side(list.filter((t) => t.blogger === WHIP));
+	const latest = list.reduce((d, t) => (t.date > d ? t.date : d), '');
+	const name = list.find((t) => t.stock)?.stock || list[0].name;
+	const code = list.find((t) => t.code)?.code || '';
+	return { k, name, code, jw, wh, both: !!(jw && wh), latest };
+}).sort((a, b) => Number(b.both) - Number(a.both) || b.latest.localeCompare(a.latest));
+const recent = [...all].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 40);
+const bothN = rows.filter((r) => r.both).length;
+const fmt = (n?: number) => (n === undefined || n === null || Number.isNaN(n) ? '—' : n >= 100 ? n.toFixed(1) : n.toFixed(2));
+const safe = (u?: string) => (u && /^https?:\/\//.test(u) ? u : '');
+const lastText = (s?: Side) => (s?.last ? `${s.last.date.slice(2)} ${s.last.action} @${fmt(s.last.price)}` : '');
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title="抄作业持仓表" description="James Wong 和 執鞭之士 在博客里写到的每一笔港股买卖，按股票汇总。" />
+		<style>
+			main { width: 1040px; }
+			.lead { color: rgb(var(--gray)); font-size: 0.9em; margin: 0 0 1.5rem; }
+			.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9em, 1fr)); gap: 0.75rem; margin: 0 0 2rem; }
+			.stat { border: 1px solid rgb(var(--gray-light)); border-radius: 8px; padding: 0.6rem 0.8rem; }
+			.stat b { display: block; font-size: 1.5em; color: rgb(var(--black)); line-height: 1.2; }
+			.stat span { font-size: 0.78em; color: rgb(var(--gray)); }
+			h2 { font-size: 1.15em; margin: 2rem 0 0.6rem; }
+			.scroll { overflow-x: auto; }
+			table { width: 100%; border-collapse: collapse; font-size: 0.78em; line-height: 1.4; }
+			th, td { padding: 0.45rem 0.5rem; border-bottom: 1px solid rgb(var(--gray-light)); text-align: left; vertical-align: top; }
+			th { color: rgb(var(--gray)); font-weight: 600; white-space: nowrap; }
+			th.grp { text-align: center; border-bottom: 2px solid rgb(var(--gray-light)); }
+			td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+			td.name b { color: rgb(var(--black)); }
+			td.name small { color: rgb(var(--gray)); margin-left: 0.3em; }
+			.both { display: inline-block; font-size: 0.85em; color: #fff; background: rgb(var(--accent)); border-radius: 4px; padding: 0 0.35em; margin-left: 0.3em; }
+			.closed { color: rgb(var(--gray)); }
+			.buy { color: #0a7c3e; } .sell { color: #c0392b; }
+			.tools { margin: 0 0 0.6rem; }
+			.tools input { font: inherit; font-size: 16px; padding: 0.45rem 0.7rem; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; width: min(100%, 22rem); }
+			.note { font-size: 0.78em; color: rgb(var(--gray)); margin-top: 0.6rem; }
+			@media (max-width: 720px) { table { font-size: 0.72em; } th, td { padding: 0.35rem 0.3rem; } }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>抄作业持仓表</h1>
+			<p class="lead">
+				从 <a href="https://jameswongonmoney.blogspot.com/">James Wong on Money</a> 和 <a href="https://whipblogger.blogspot.com/">執鞭之士</a>
+				的帖子里提取的每一笔买卖，按股票汇总，每天早上随每日译文自动更新。两人都买卖过的股票排在最前面。
+			</p>
+			{all.length === 0 ? (
+				<p class="lead">还没有交易记录。</p>
+			) : (
+				<>
+					<div class="stats">
+						<div class="stat"><b>{all.length}</b><span>笔买卖记录</span></div>
+						<div class="stat"><b>{rows.length}</b><span>只股票</span></div>
+						<div class="stat"><b>{bothN}</b><span>只两人都买卖过</span></div>
+						<div class="stat"><b>{recent[0]?.date ?? '—'}</b><span>最近一笔</span></div>
+					</div>
+
+					<h2>按股票汇总</h2>
+					<div class="tools"><input id="q" type="search" placeholder="搜股票名或代码，例如：建行、0941" aria-label="搜索股票" /></div>
+					<div class="scroll">
+						<table id="sum">
+							<thead>
+								<tr><th rowspan="2">股票</th><th class="grp" colspan="3">James Wong</th><th class="grp" colspan="3">執鞭之士</th></tr>
+								<tr><th>最近操作</th><th>记录内买入均价</th><th>记录内净买入股数</th><th>最近操作</th><th>买入均价</th><th>他写的持仓均价</th></tr>
+							</thead>
+							<tbody>
+								{rows.map((r) => (
+									<tr data-text={`${r.name} ${r.code}`.toLowerCase()}>
+										<td class="name"><b>{r.name}</b><small>{r.code}</small>{r.both && <span class="both">两人都有</span>}</td>
+										<td class={`num ${r.jw?.closed ? 'closed' : ''}`}>{r.jw ? <>{lastText(r.jw)}{r.jw.closed && '（已清仓）'}</> : '—'}</td>
+										<td class="num">{r.jw ? fmt(r.jw.buyAvg) : '—'}</td>
+										<td class="num">{r.jw?.net !== undefined ? r.jw.net.toLocaleString() : '—'}</td>
+										<td class={`num ${r.wh?.closed ? 'closed' : ''}`}>{r.wh ? <>{lastText(r.wh)}{r.wh.closed && '（已清仓）'}</> : '—'}</td>
+										<td class="num">{r.wh ? fmt(r.wh.buyAvg) : '—'}</td>
+										<td class="num">{r.wh?.avgCost ? fmt(r.wh.avgCost) : '—'}</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+					<p class="note">
+						「记录内」只算博客写到的买卖：不含开博前已有的持仓，所以净买入股数可能是负数（卖掉了更早买的货）。
+						執鞭之士多数帖子只写持股增减百分比、不写股数，他的买入均价是各次买入价的简单平均；「他写的持仓均价」是他在帖子里自己说的成本。
+					</p>
+
+					<h2>最近 40 笔操作</h2>
+					<div class="scroll">
+						<table>
+							<thead><tr><th>日期</th><th>博主</th><th>操作</th><th>股票</th><th>价格</th><th>股数 / 变动</th><th>备注</th></tr></thead>
+							<tbody>
+								{recent.map((t) => (
+									<tr>
+										<td class="num">{safe(t.link) ? <a href={safe(t.link)} rel="nofollow noopener">{t.date}</a> : t.date}</td>
+										<td>{t.blogger === JW ? 'James Wong' : t.blogger}</td>
+										<td class={isBuy(t.action) ? 'buy' : 'sell'}>{t.action}</td>
+										<td>{t.stock || t.name}<small> {t.code}</small></td>
+										<td class="num">{fmt(t.price)}</td>
+										<td class="num">{t.qty ? t.qty.toLocaleString() : t.qty_change_pct ? `${t.qty_change_pct > 0 ? '+' : ''}${t.qty_change_pct}%` : '—'}</td>
+										<td>{t.note || ''}</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+				</>
+			)}
+		</main>
+		<Footer />
+		<script>
+			{
+				const q = document.getElementById('q') as HTMLInputElement | null;
+				q?.addEventListener('input', () => {
+					const term = q.value.trim().toLowerCase();
+					document.querySelectorAll<HTMLElement>('#sum tbody tr').forEach((tr) => {
+						tr.hidden = !!term && !(tr.dataset.text || '').includes(term);
+					});
+				});
+			}
+		</script>
+	</body>
+</html>
