@@ -83,5 +83,31 @@ import HeaderLink from './HeaderLink.astro';
 		.social-links {
 			display: none;
 		}
+		/* 手机：站名一行放不下就缩小，导航不换行、可横向滑动 */
+		header {
+			padding: 0 12px;
+		}
+		nav {
+			gap: 8px;
+		}
+		h2 {
+			font-size: 0.85em;
+			white-space: nowrap;
+			flex: none;
+		}
+		.internal-links {
+			display: flex;
+			overflow-x: auto;
+			white-space: nowrap;
+			scrollbar-width: none;
+			min-width: 0;
+		}
+		.internal-links::-webkit-scrollbar {
+			display: none;
+		}
+		.internal-links :global(a) {
+			padding: 0.9em 0.4em;
+			font-size: 0.88em;
+		}
 	}
 </style>
