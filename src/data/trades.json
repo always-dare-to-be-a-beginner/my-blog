@@ -1,6 +1,28 @@
 [
  {
   "blogger": "James Wong on Money",
+  "date": "2026-11-30",
+  "action": "减持",
+  "name": "香港電訊",
+  "price": 12.53,
+  "qty": 2000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/11/291-20261128-2113.html",
+  "code": "6823",
+  "stock": "香港电讯"
+ },
+ {
+  "blogger": "James Wong on Money",
+  "date": "2026-11-30",
+  "action": "增持",
+  "name": "和電",
+  "price": 1.085,
+  "qty": 24000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/11/291-20261128-2113.html",
+  "code": "0215",
+  "stock": "和记电讯香港"
+ },
+ {
+  "blogger": "James Wong on Money",
   "date": "2026-11-29",
   "action": "减持",
   "name": "香港電訊",
