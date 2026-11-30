@@ -52,6 +52,23 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 			.last-updated-on {
 				font-style: italic;
 			}
+			/* 手机：去掉 main 和 .prose 叠加的两层左右边距，正文从约 280px 放宽到约 358px（390px 屏） */
+			@media (max-width: 720px) {
+				main {
+					width: 100%;
+					padding: 0.5em 16px 2em;
+					box-sizing: border-box;
+				}
+				.prose {
+					width: 100%;
+					max-width: 100%;
+					padding: 0;
+				}
+				.title {
+					padding: 0.5em 0 0;
+					margin-bottom: 0.5em;
+				}
+			}
 		</style>
 	</head>
 

@@ -17,7 +17,7 @@
 		0 16px 32px rgba(var(--gray), 33%);
 }
 body {
-	font-family: var(--font-atkinson);
+	font-family: var(--font-atkinson), -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
 	margin: 0;
 	padding: 0;
 	text-align: left;
@@ -45,20 +45,26 @@ h6 {
 	color: rgb(var(--black));
 	line-height: 1.2;
 }
+/* 标题按中文长文重新定级：原模板（英文）的 3em/2.4em 在手机上一个标题就占两三行 */
 h1 {
-	font-size: 3.052em;
+	font-size: 2.2em;
 }
 h2 {
-	font-size: 2.441em;
+	font-size: 1.6em;
 }
 h3 {
-	font-size: 1.953em;
+	font-size: 1.3em;
 }
 h4 {
-	font-size: 1.563em;
+	font-size: 1.12em;
 }
 h5 {
-	font-size: 1.25em;
+	font-size: 1em;
+}
+.prose h2,
+.prose h3,
+.prose h4 {
+	margin-top: 1.6em;
 }
 strong,
 b {
@@ -74,7 +80,29 @@ p {
 	margin-bottom: 1em;
 }
 .prose p {
-	margin-bottom: 2em;
+	margin-bottom: 1.1em;
+}
+.prose li {
+	margin-bottom: 0.3em;
+}
+.prose a {
+	overflow-wrap: anywhere;
+}
+.prose table {
+	display: block;
+	overflow-x: auto;
+	border-collapse: collapse;
+	font-size: 0.85em;
+}
+.prose th,
+.prose td {
+	padding: 0.35em 0.6em;
+	border-bottom: 1px solid rgb(var(--gray-light));
+	vertical-align: top;
+}
+.prose img {
+	display: block;
+	margin: 0.6em auto;
 }
 textarea {
 	width: 100%;
@@ -106,19 +134,41 @@ pre > code {
 blockquote {
 	border-left: 4px solid var(--accent);
 	padding: 0 0 0 20px;
-	margin: 0;
-	font-size: 1.333em;
+	margin: 0 0 1.1em;
+	font-size: 1em;
+	color: rgb(var(--gray));
+}
+blockquote p {
+	margin: 0.3em 0;
 }
 hr {
 	border: none;
 	border-top: 1px solid rgb(var(--gray-light));
 }
 @media (max-width: 720px) {
+	/* 手机：17px 正文、1.8 行高，每行约 21 个汉字；标题再降一级 */
 	body {
-		font-size: 18px;
+		font-size: 17px;
+		line-height: 1.8;
 	}
 	main {
 		padding: 1em;
+	}
+	h1 {
+		font-size: 1.6em;
+	}
+	h2 {
+		font-size: 1.35em;
+	}
+	h3 {
+		font-size: 1.18em;
+	}
+	h4 {
+		font-size: 1.05em;
+	}
+	blockquote {
+		padding-left: 12px;
+		font-size: 0.92em;
 	}
 }
 
