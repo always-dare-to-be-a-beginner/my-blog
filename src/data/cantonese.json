@@ -1926,5 +1926,85 @@
   "seen": [
    "2026-12-03"
   ]
+ },
+ {
+  "yue": "货源",
+  "trad": "貨源",
+  "jyutping": "fo3 jyun4",
+  "mandarin": "（股票）筹码来源",
+  "note": "港股圈指所卖出的股票是从哪里来的、谁的持仓。",
+  "example": "貨源是細摩代客泊車或自己持有，難以考究。",
+  "example_zh": "减持的筹码来源是小摩替客户代持还是自己持有，难以考证。",
+  "feed": "阿B講股",
+  "title": "領展遭細摩減持",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_03.html",
+  "day": "2026-12-04",
+  "seen": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "yue": "细摩",
+  "trad": "細摩",
+  "jyutping": "sai3 mo1",
+  "mandarin": "小摩，即摩根大通",
+  "note": "「細」是小，「摩」取自摩根；港股圈对摩根大通的俗称。",
+  "example": "貨源是細摩代客泊車或自己持有，難以考究。",
+  "example_zh": "减持的筹码来源是小摩替客户代持还是自己持有，难以考证。",
+  "feed": "阿B講股",
+  "title": "領展遭細摩減持",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_03.html",
+  "day": "2026-12-04",
+  "seen": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "yue": "代客泊车",
+  "trad": "代客泊車",
+  "jyutping": "doi6 haak3 paak3 ce1",
+  "mandarin": "替客户代持股票",
+  "note": "字面是代客停车，比喻机构替客户暂时持有股票。",
+  "example": "貨源是細摩代客泊車或自己持有，難以考究。",
+  "example_zh": "减持的筹码来源是小摩替客户代持还是自己持有，难以考证。",
+  "feed": "阿B講股",
+  "title": "領展遭細摩減持",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_03.html",
+  "day": "2026-12-04",
+  "seen": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "yue": "候位",
+  "trad": "候位",
+  "jyutping": "hau6 wai2",
+  "mandarin": "等候合适的买入位置",
+  "note": "字面是排队等位，这里指等股价跌到理想价位再买入。",
+  "example": "筆者已將其放入監察名單 候位慢慢累積。",
+  "example_zh": "笔者已将其放入监察名单，等候买入时机慢慢累积。",
+  "feed": "阿B講股",
+  "title": "領展遭細摩減持",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_03.html",
+  "day": "2026-12-04",
+  "seen": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "yue": "捞底",
+  "trad": "撈底",
+  "jyutping": "laau1 dai2",
+  "mandarin": "抄底",
+  "note": "在股价跌至低位时买入。",
+  "example": "待下星期議息結果明朗後 才決定是否撈底。",
+  "example_zh": "待下星期议息结果明朗后，才决定是否抄底。",
+  "feed": "阿B講股",
+  "title": "領展遭細摩減持",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_03.html",
+  "day": "2026-12-04",
+  "seen": [
+   "2026-12-04"
+  ]
  }
 ]
