@@ -6,22 +6,27 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import data from '../data/stock_index.json';
 
-type Stock = { code: string; name: string; view: string };
+type Stock = { code: string; name: string; view: string; type?: string; act?: string; price?: number | null; ptype?: string };
+type Trade = { day: string; blog: string; code: string; name: string; act: string; price?: number; qty?: number; link?: string };
 type Row = { day: string; blog: string; title: string; link: string; src: string; note?: string; stocks: Stock[] };
 type Watch = { name: string; site: string; note?: string };
 
 const rows = ((data as any).rows ?? []) as Row[];
 const watch = ((data as any).watch ?? []) as Watch[];
 const updated = (data as any).updated ?? '';
+const trades = ((data as any).trades ?? []) as Trade[];
+const priceText = (s: Stock) => (s.price ? `${s.ptype || '价格'} ${s.price}` : '');
 const safe = (u?: string) => (u && /^https?:\/\//.test(u) ? u : '');
 const SRC: Record<string, string> = { main: '日报', watch: '观察', web: '网络' };
 
 // 按股票归组：近 7 天讨论篇数多的排前面，其次看最近一次被讨论的日期
-const groups = new Map<string, { code: string; name: string; items: { row: Row; view: string }[] }>();
+const groups = new Map<string, { code: string; name: string; type: string; items: { row: Row; s: Stock }[] }>();
 for (const r of rows) {
 	for (const s of r.stocks) {
-		if (!groups.has(s.code)) groups.set(s.code, { code: s.code, name: s.name, items: [] });
-		groups.get(s.code)!.items.push({ row: r, view: s.view });
+		if (!groups.has(s.code)) groups.set(s.code, { code: s.code, name: s.name, type: s.type || '股票', items: [] });
+		const g = groups.get(s.code)!;
+		if (s.type && s.type.includes('ETF')) g.type = s.type;
+		g.items.push({ row: r, s });
 	}
 }
 const days = rows.map((r) => r.day).sort();
@@ -32,6 +37,9 @@ const list = [...groups.values()].map((g) => {
 	return { ...g, week: g.items.filter((i) => i.row.day >= weekAgo).length, latest: g.items[0]?.row.day ?? '' };
 });
 list.sort((a, b) => b.week - a.week || (a.latest < b.latest ? 1 : -1) || b.items.length - a.items.length);
+const etfs = list.filter((g) => g.type.includes('ETF')).sort((a, b) => (a.type === '高息ETF' ? 0 : 1) - (b.type === '高息ETF' ? 0 : 1));
+const stocks = list.filter((g) => !g.type.includes('ETF'));
+const etfTrades = [...trades].sort((a, b) => (a.day < b.day ? 1 : -1));
 ---
 
 <!doctype html>
@@ -65,6 +73,12 @@ list.sort((a, b) => b.week - a.week || (a.latest < b.latest ? 1 : -1) || b.items
 			.watch { font-size: 0.85em; columns: 2 18rem; padding-left: 1.1em; }
 			.watch li { margin: 0 0 0.25rem; break-inside: avoid; }
 			.empty { padding: 2rem 0; color: rgb(var(--gray)); }
+			.sec { margin: 1.6rem 0 0.3rem; }
+			.px { font-size: 0.8em; font-weight: 700; padding: 0 0.35rem; margin-right: 0.35rem; border-radius: 4px; background: rgb(var(--gray-light)); white-space: nowrap; }
+			.px.buy { background: #ffe1e1; color: #b3261e; }
+			.px.sell { background: #dff3e4; color: #1e7b34; }
+			.trades { font-size: 0.8em; margin: 0.6rem 0 1rem; }
+			.trades th, .trades td { padding: 0.25em 0.5em; border-bottom: 1px solid rgb(var(--gray-light)); text-align: left; white-space: nowrap; }
 		</style>
 	</head>
 	<body>
@@ -85,20 +99,56 @@ list.sort((a, b) => b.week - a.week || (a.latest < b.latest ? 1 : -1) || b.items
 				<>
 					<div class="tools"><input id="q" type="search" placeholder="搜股票名称、代号或博客，例如：领展、823、阿B" aria-label="搜索" /></div>
 					<div id="list">
-						{list.map((g, n) => (
+						<h2 class="sec">高息 ETF</h2>
+						<p class="meta">博主们近 30 天对 ETF 的观点和操作，以及抄作业持仓表里近 180 天的 ETF 成交（带价格）。</p>
+						{etfs.map((g, n) => (
+							<details class="stock" open={true} data-text={[g.code, g.name, ...g.items.map((i) => i.row.blog)].join(' ').toLowerCase()}>
+								<summary>
+									<span class="name">{g.name}</span>{g.type !== '高息ETF' && <span class="meta">（非高息）</span>}<span class="code">{g.code.padStart(4, '0')}.HK</span>
+									<span class="meta">近 7 天 {g.week} 篇 · 30 天 {g.items.length} 篇 · 最近 {g.latest.slice(5)}</span>
+								</summary>
+								<ul>
+									{g.items.map(({ row, s }) => (
+										<li>
+											<span class={`tag ${row.src}`}>{SRC[row.src] ?? row.src}</span>
+											<span class="src">{row.day.slice(5)} {row.blog}{row.note && row.src !== 'web' ? `（${row.note}）` : ''}</span>{' '}
+											{safe(row.link) ? <a href={safe(row.link)} rel="nofollow noopener">《{row.title}》</a> : <>《{row.title}》</>}
+											{row.src === 'main' && <> · <a href={`/blog/${row.day}/`}>译文</a></>}
+											<div class="view">{priceText(s) && <span class={`px ${s.act === '卖出' ? 'sell' : s.act === '买入' ? 'buy' : ''}`}>{priceText(s)}</span>}{s.view}</div>
+										</li>
+									))}
+								</ul>
+							</details>
+						))}
+						{etfTrades.length > 0 && (
+							<table class="trades">
+								<thead><tr><th>日期</th><th>博主</th><th>ETF</th><th>操作</th><th>价格</th><th>数量</th></tr></thead>
+								<tbody>
+									{etfTrades.map((x) => (
+										<tr data-text={[x.code, x.name, x.blog].join(' ').toLowerCase()}>
+											<td>{x.day.slice(2)}</td><td>{x.blog}</td>
+											<td>{safe(x.link) ? <a href={safe(x.link)} rel="nofollow noopener">{x.name}</a> : x.name}（{x.code}）</td>
+											<td>{x.act}</td><td>{x.price ?? ''}</td><td>{x.qty ?? ''}</td>
+										</tr>
+									))}
+								</tbody>
+							</table>
+						)}
+						<h2 class="sec">个股与 REIT</h2>
+						{stocks.map((g, n) => (
 							<details class="stock" open={n < 5} data-text={[g.code, g.name, ...g.items.map((i) => i.row.blog)].join(' ').toLowerCase()}>
 								<summary>
 									<span class="name">{g.name}</span><span class="code">{g.code.padStart(4, '0')}.HK</span>
 									<span class="meta">近 7 天 {g.week} 篇 · 30 天 {g.items.length} 篇 · 最近 {g.latest.slice(5)}</span>
 								</summary>
 								<ul>
-									{g.items.map(({ row, view }) => (
+									{g.items.map(({ row, s }) => (
 										<li>
 											<span class={`tag ${row.src}`}>{SRC[row.src] ?? row.src}</span>
 											<span class="src">{row.day.slice(5)} {row.blog}{row.note && row.src !== 'web' ? `（${row.note}）` : ''}</span>{' '}
 											{safe(row.link) ? <a href={safe(row.link)} rel="nofollow noopener">《{row.title}》</a> : <>《{row.title}》</>}
 											{row.src === 'main' && <> · <a href={`/blog/${row.day}/`}>译文</a></>}
-											<div class="view">{view}</div>
+											<div class="view">{priceText(s) && <span class={`px ${s.act === '卖出' ? 'sell' : s.act === '买入' ? 'buy' : ''}`}>{priceText(s)}</span>}{s.view}</div>
 										</li>
 									))}
 								</ul>
