@@ -1,0 +1,110 @@
+---
+// 宏观看板：每日一行（利率、资金面）的近 30 天走势、本月数据日历、刚公布的数据，以及每个指标的小白解释。
+// 数据由 ~/feed-digest/macro.py 每天写入 src/data/macro.json，这个页面只负责展示。
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import data from '../data/macro.json';
+
+type Info = { name: string; what: string };
+const d = data as any;
+const history = [...(d.history ?? [])].reverse() as any[];
+const calendar = (d.calendar ?? []) as { date: string; key: string; note?: string; approx?: boolean }[];
+const released = (d.released ?? []) as { date: string; key: string; name: string; value: string; prev?: string; expect?: string; read?: string }[];
+const guide = (d.guide ?? {}) as Record<string, Info>;
+const events = (d.events ?? {}) as Record<string, Info>;
+const today = (d.updated ?? '').slice(0, 10);
+const fmt = (v: any, n: number) => (typeof v === 'number' ? v.toFixed(n) : '');
+const COLS: [string, string, number][] = [['us10y', '美债10年 %', 2], ['hibor', 'HIBOR 1月 %', 2], ['south', '南向 亿', 1], ['hkd', '港元', 4], ['vix', 'VIX', 1], ['hsi', '恒指', 0]];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title="宏观看板" description="利率、资金面每日一行，数据日历，附小白解读。" />
+		<style>
+			main { width: 860px; }
+			.lead { color: rgb(var(--gray)); font-size: 0.9em; }
+			table { font-size: 0.82em; border-collapse: collapse; width: 100%; }
+			th, td { padding: 0.3em 0.5em; border-bottom: 1px solid rgb(var(--gray-light)); text-align: left; white-space: nowrap; }
+			td.num { text-align: right; font-variant-numeric: tabular-nums; }
+			.wrap { overflow-x: auto; }
+			.v-good { color: #b3261e; font-weight: 700; }
+			.v-bad { color: #1e7b34; font-weight: 700; }
+			.notes { font-size: 0.86em; color: rgb(var(--gray-dark)); margin: 0.4rem 0 0; padding-left: 1.1em; }
+			.past { color: rgb(var(--gray)); }
+			.today td { background: #fff7d6; }
+			.read { font-size: 0.85em; color: rgb(var(--gray-dark)); }
+			dl { font-size: 0.9em; }
+			dt { font-weight: 700; margin-top: 0.7rem; }
+			dd { margin: 0.1rem 0 0 1rem; color: rgb(var(--gray-dark)); }
+			h2 { font-size: 1.15em; margin-top: 2rem; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>宏观看板</h1>
+			<p class="lead">每天 05:00 自动更新（{d.updated}）。数字来自 Yahoo、金管局和东方财富，数据日历和公布值由 AI 联网查询，以官方公布为准。最下面有每个指标的小白解释。</p>
+
+			{history[0] && (
+				<>
+					<h2>今天：对收息股{history[0].verdict}</h2>
+					<ul class="notes">{(history[0].notes ?? []).map((n: string) => <li>{n}</li>)}</ul>
+				</>
+			)}
+
+			<h2>每日一行 · 近 30 天</h2>
+			<div class="wrap">
+				<table>
+					<thead><tr><th>日期</th>{COLS.map(([, label]) => <th>{label}</th>)}<th>对收息股</th></tr></thead>
+					<tbody>
+						{history.map((h) => (
+							<tr>
+								<td>{h.day.slice(5)}</td>
+								{COLS.map(([k, , n]) => <td class="num">{k === 'hsi' && typeof h[k] === 'number' ? Math.round(h[k]).toLocaleString() : fmt(h[k], n)}</td>)}
+								<td class={h.verdict === '偏利好' ? 'v-good' : h.verdict === '偏不利' ? 'v-bad' : ''}>{h.verdict}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+
+			{released.length > 0 && (
+				<>
+					<h2>刚公布的数据</h2>
+					<ul>
+						{released.map((r) => (
+							<li>
+								<b>{r.name}</b>（{r.date.slice(5)}）：{r.value}
+								{(r.prev || r.expect) && <span class="read">（{[r.prev && `前值 ${r.prev}`, r.expect && `预期 ${r.expect}`].filter(Boolean).join('，')}）</span>}
+								{r.read && <div class="read">👉 {r.read}</div>}
+							</li>
+						))}
+					</ul>
+				</>
+			)}
+
+			<h2>数据日历</h2>
+			<table>
+				<thead><tr><th>日期</th><th>数据</th><th>说明</th></tr></thead>
+				<tbody>
+					{calendar.map((e) => (
+						<tr class={e.date < today ? 'past' : e.date === today ? 'today' : ''}>
+							<td>{e.date.slice(5)}{e.approx ? '（约）' : ''}</td>
+							<td>{events[e.key]?.name ?? e.key}</td>
+							<td>{e.note && e.note !== '约' ? e.note : ''}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+
+			<h2>小白解释：每日一行</h2>
+			<dl>{Object.values(guide).map((g) => <><dt>{g.name}</dt><dd>{g.what}</dd></>)}</dl>
+			<h2>小白解释：月度数据</h2>
+			<dl>{Object.values(events).map((g) => <><dt>{g.name}</dt><dd>{g.what}</dd></>)}</dl>
+			<p class="lead">颜色按港股习惯：红色是利好，绿色是不利。</p>
+		</main>
+		<Footer />
+	</body>
+</html>
