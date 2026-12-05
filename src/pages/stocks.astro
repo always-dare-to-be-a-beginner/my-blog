@@ -1,0 +1,137 @@
+---
+// 港股索引：每日译文 + 观察博客 + 联网搜索里，每只港股近 30 天被谁、怎么讨论过。
+// 数据由 ~/feed-digest/translate.py（related.py）每天写入 src/data/stock_index.json，这个页面只负责展示。
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import data from '../data/stock_index.json';
+
+type Stock = { code: string; name: string; view: string };
+type Row = { day: string; blog: string; title: string; link: string; src: string; note?: string; stocks: Stock[] };
+type Watch = { name: string; site: string; note?: string };
+
+const rows = ((data as any).rows ?? []) as Row[];
+const watch = ((data as any).watch ?? []) as Watch[];
+const updated = (data as any).updated ?? '';
+const safe = (u?: string) => (u && /^https?:\/\//.test(u) ? u : '');
+const SRC: Record<string, string> = { main: '日报', watch: '观察', web: '网络' };
+
+// 按股票归组：近 7 天讨论篇数多的排前面，其次看最近一次被讨论的日期
+const groups = new Map<string, { code: string; name: string; items: { row: Row; view: string }[] }>();
+for (const r of rows) {
+	for (const s of r.stocks) {
+		if (!groups.has(s.code)) groups.set(s.code, { code: s.code, name: s.name, items: [] });
+		groups.get(s.code)!.items.push({ row: r, view: s.view });
+	}
+}
+const days = rows.map((r) => r.day).sort();
+const last = days[days.length - 1] ?? '';
+const weekAgo = last ? new Date(Date.parse(last) - 6 * 864e5).toISOString().slice(0, 10) : '';
+const list = [...groups.values()].map((g) => {
+	g.items.sort((a, b) => (a.row.day < b.row.day ? 1 : a.row.day > b.row.day ? -1 : 0));
+	return { ...g, week: g.items.filter((i) => i.row.day >= weekAgo).length, latest: g.items[0]?.row.day ?? '' };
+});
+list.sort((a, b) => b.week - a.week || (a.latest < b.latest ? 1 : -1) || b.items.length - a.items.length);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title="港股索引" description="每日译文和观察博客里，每只港股近 30 天被谁、怎么讨论过。" />
+		<style>
+			main { width: 860px; }
+			.lead { color: rgb(var(--gray)); margin: 0 0 1rem; font-size: 0.9em; }
+			.tools { margin: 0 0 1.2rem; }
+			.tools input {
+				width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 0.5rem 0.8rem;
+				border: 1px solid rgb(var(--gray-light)); border-radius: 8px; background: #fff;
+			}
+			.stock { border-bottom: 1px solid rgb(var(--gray-light)); padding: 0.6rem 0; }
+			.stock summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem; }
+			.stock summary::-webkit-details-marker { display: none; }
+			.stock summary::before { content: '▸'; color: rgb(var(--gray)); font-size: 0.8em; }
+			.stock[open] summary::before { content: '▾'; }
+			.name { font-weight: 700; color: rgb(var(--black)); font-size: 1.05em; }
+			.code { font-family: ui-monospace, Menlo, monospace; font-size: 0.8em; color: rgb(var(--accent)); }
+			.meta { font-size: 0.78em; color: rgb(var(--gray)); }
+			.stock ul { list-style: none; margin: 0.4rem 0 0.2rem; padding: 0 0 0 1rem; font-size: 0.86em; line-height: 1.5; }
+			.stock li { margin: 0 0 0.45rem; }
+			.stock li .src { font-size: 0.85em; color: rgb(var(--gray)); }
+			.tag { font-size: 0.75em; padding: 0 0.35rem; border-radius: 4px; background: rgb(var(--gray-light)); color: rgb(var(--gray-dark)); margin-right: 0.3rem; }
+			.tag.web { background: #fff3d6; }
+			.tag.main { background: #e3e8ff; }
+			.view { color: rgb(var(--gray-dark)); }
+			h2 { font-size: 1.15em; margin-top: 2.2rem; }
+			.watch { font-size: 0.85em; columns: 2 18rem; padding-left: 1.1em; }
+			.watch li { margin: 0 0 0.25rem; break-inside: avoid; }
+			.empty { padding: 2rem 0; color: rgb(var(--gray)); }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>港股索引</h1>
+			<p class="lead">
+				每日译文、{watch.length} 个观察博客和联网搜索里，每只港股近 30 天被谁、怎么讨论过（观点和操作由 AI 提取，以原文为准）。
+				{list.length > 0 && <>共 {list.length} 只、{rows.length} 篇，更新于 {updated}。</>}
+				按近 7 天讨论篇数排序，点股票展开。
+				<span class="tag main">日报</span>每日译文
+				<span class="tag">观察</span>观察博客
+				<span class="tag web">网络</span>联网搜索
+			</p>
+			{list.length === 0 ? (
+				<p class="empty">索引还是空的。</p>
+			) : (
+				<>
+					<div class="tools"><input id="q" type="search" placeholder="搜股票名称、代号或博客，例如：领展、823、阿B" aria-label="搜索" /></div>
+					<div id="list">
+						{list.map((g, n) => (
+							<details class="stock" open={n < 5} data-text={[g.code, g.name, ...g.items.map((i) => i.row.blog)].join(' ').toLowerCase()}>
+								<summary>
+									<span class="name">{g.name}</span><span class="code">{g.code.padStart(4, '0')}.HK</span>
+									<span class="meta">近 7 天 {g.week} 篇 · 30 天 {g.items.length} 篇 · 最近 {g.latest.slice(5)}</span>
+								</summary>
+								<ul>
+									{g.items.map(({ row, view }) => (
+										<li>
+											<span class={`tag ${row.src}`}>{SRC[row.src] ?? row.src}</span>
+											<span class="src">{row.day.slice(5)} {row.blog}{row.note && row.src !== 'web' ? `（${row.note}）` : ''}</span>{' '}
+											{safe(row.link) ? <a href={safe(row.link)} rel="nofollow noopener">《{row.title}》</a> : <>《{row.title}》</>}
+											{row.src === 'main' && <> · <a href={`/blog/${row.day}/`}>译文</a></>}
+											<div class="view">{view}</div>
+										</li>
+									))}
+								</ul>
+							</details>
+						))}
+					</div>
+					<p id="none" class="empty" hidden>没有找到匹配的股票。</p>
+				</>
+			)}
+			<h2>观察博客（只建索引，不翻译）</h2>
+			<ul class="watch">
+				{watch.map((w) => (
+					<li><a href={safe(w.site)} rel="nofollow noopener">{w.name}</a>{w.note && <span class="meta">（{w.note}）</span>}</li>
+				))}
+			</ul>
+		</main>
+		<Footer />
+		<script>
+			{
+				const q = document.getElementById('q') as HTMLInputElement | null;
+				const none = document.getElementById('none');
+				q?.addEventListener('input', () => {
+					const t = (q.value || '').trim().toLowerCase();
+					let shown = 0;
+					document.querySelectorAll<HTMLDetailsElement>('.stock').forEach((d) => {
+						const hit = !t || (d.dataset.text || '').includes(t);
+						d.hidden = !hit;
+						if (hit) shown++;
+						if (t && hit) d.open = true;
+					});
+					if (none) none.hidden = shown > 0;
+				});
+			}
+		</script>
+	</body>
+</html>
