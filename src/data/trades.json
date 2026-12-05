@@ -1,6 +1,39 @@
 [
  {
   "blogger": "James Wong on Money",
+  "date": "2026-12-06",
+  "action": "减持",
+  "name": "長建",
+  "price": 72.35,
+  "qty": 1000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/292-20261205-2120.html",
+  "code": "1038",
+  "stock": "长江基建集团"
+ },
+ {
+  "blogger": "James Wong on Money",
+  "date": "2026-12-06",
+  "action": "增持",
+  "name": "平保",
+  "price": 52.5,
+  "qty": 1000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/292-20261205-2120.html",
+  "code": "2318",
+  "stock": "中国平安"
+ },
+ {
+  "blogger": "James Wong on Money",
+  "date": "2026-12-06",
+  "action": "增持",
+  "name": "海油",
+  "price": 21.36,
+  "qty": 1000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/292-20261205-2120.html",
+  "code": "0883",
+  "stock": "中国海洋石油"
+ },
+ {
+  "blogger": "James Wong on Money",
   "date": "2026-11-30",
   "action": "减持",
   "name": "香港電訊",
