@@ -26,11 +26,11 @@ body {
 	word-wrap: break-word;
 	overflow-wrap: break-word;
 	color: rgb(var(--gray-dark));
-	font-size: 20px;
-	line-height: 1.7;
+	font-size: 17px;
+	line-height: 1.6;
 }
 main {
-	width: 720px;
+	width: 800px;
 	max-width: calc(100% - 2em);
 	margin: auto;
 	padding: 3em 1em;
@@ -64,7 +64,8 @@ h5 {
 .prose h2,
 .prose h3,
 .prose h4 {
-	margin-top: 1.6em;
+	margin-top: 1.2em;
+	margin-bottom: 0.4em;
 }
 strong,
 b {
@@ -77,13 +78,18 @@ a:hover {
 	color: var(--accent);
 }
 p {
-	margin-bottom: 1em;
+	margin: 0 0 0.7em;
 }
 .prose p {
-	margin-bottom: 1.1em;
+	margin: 0 0 0.65em;
+}
+.prose ul,
+.prose ol {
+	margin: 0.3em 0 0.7em;
+	padding-left: 1.3em;
 }
 .prose li {
-	margin-bottom: 0.3em;
+	margin-bottom: 0.15em;
 }
 .prose a {
 	overflow-wrap: anywhere;
@@ -102,7 +108,10 @@ p {
 }
 .prose img {
 	display: block;
-	margin: 0.6em auto;
+	margin: 0.4em auto;
+	max-height: 420px;
+	width: auto;
+	object-fit: contain;
 }
 textarea {
 	width: 100%;
@@ -134,22 +143,25 @@ pre > code {
 blockquote {
 	border-left: 4px solid var(--accent);
 	padding: 0 0 0 20px;
-	margin: 0 0 1.1em;
-	font-size: 1em;
+	margin: 0 0 0.7em;
+	font-size: 0.9em;
 	color: rgb(var(--gray));
 }
 blockquote p {
-	margin: 0.3em 0;
+	margin: 0.15em 0;
 }
 hr {
 	border: none;
 	border-top: 1px solid rgb(var(--gray-light));
 }
 @media (max-width: 720px) {
-	/* 手机：17px 正文、1.8 行高，每行约 21 个汉字；标题再降一级 */
+	/* 手机：16px 正文、1.65 行高，每行约 22 个汉字；标题再降一级（2026-12-05 调紧凑） */
 	body {
-		font-size: 17px;
-		line-height: 1.8;
+		font-size: 16px;
+		line-height: 1.65;
+	}
+	.prose img {
+		max-height: 300px;
 	}
 	main {
 		padding: 1em;
