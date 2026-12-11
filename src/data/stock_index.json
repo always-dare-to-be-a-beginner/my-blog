@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-11 05:04",
+ "updated": "2026-12-12 05:04",
  "rows": [
+  {
+   "day": "2026-12-12",
+   "blog": "阿B講股",
+   "title": "港股第三季表現",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_11.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "股价单日跌3.51%，圣诞钟买汇丰今年看来又失效"
+    },
+    {
+     "code": "388",
+     "name": "港交所",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "三季集资与成交活跃，全球第二大IPO中心，股价不宜看得太淡"
+    },
+    {
+     "code": "1299",
+     "name": "友邦保险",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "今日跌3.09%，跌幅高于大市"
+    },
+    {
+     "code": "992",
+     "name": "联想集团",
+     "type": "股票",
+     "act": "观点",
+     "price": 16.87,
+     "ptype": "现价",
+     "view": "挫8.2%报16.87元，为最伤蓝筹股"
+    },
+    {
+     "code": "2388",
+     "name": "中银香港",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "今日跌1.87%，跌幅高于大市"
+    },
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "今日跌1.05%"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "blog": "偉哥投資手札",
+   "title": "跌出價值來",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/blog-post_11.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "7630",
+     "name": "英派药业",
+     "type": "股票",
+     "act": "买入",
+     "price": null,
+     "ptype": "",
+     "view": "日前增持；市值17亿、净现金约12亿，塞纳帕利授权欧洲，退港股通估值已低"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "blog": "執鞭之士",
+   "title": "領展 - 「獎金定獎品」?",
+   "link": "https://whipblogger.blogspot.com/2026/12/blog-post.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "823",
+     "name": "领展",
+     "type": "REIT",
+     "act": "买入",
+     "price": 38.5,
+     "ptype": "买入价",
+     "view": "选现金不以股代息，12月11日@38.5加码；若跌回36附近再投入股息"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "blog": "看山是山看水是水",
+   "title": "大A同港股今天又在拉4大内銀頂指數",
+   "link": "https://63806381.blogspot.com/2026/12/a4.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "重磅金融股下跌，内银股上涨对冲"
+    },
+    {
+     "code": "1299",
+     "name": "友邦保险",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "下跌拖累指数，由内银股上涨对冲"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-12",
+   "blog": "看山是山看水是水",
+   "title": "3320華潤醫藥升得慢更好",
+   "link": "https://63806381.blogspot.com/2026/12/3320.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "3320",
+     "name": "华润医药",
+     "type": "股票",
+     "act": "买入",
+     "price": 4.4,
+     "ptype": "买入价",
+     "view": "4.7卖出后在4.4下方买回，等升回4.7以上再卖，做正T短炒"
+    }
+   ]
+  },
   {
    "day": "2026-12-11",
    "blog": "市場先生自語",
@@ -45,6 +194,100 @@
      "price": null,
      "ptype": "",
      "view": "负债超重，加息下股价反升2.41%，走势反常"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "blog": "日日賺錢錢-牛三",
+   "title": "陸言堂 - 陳永陸 2026年12月11日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261211_01440681573.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "17",
+     "name": "新世界发展",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "供股后仍有价值：K11 MUSEA出租率99.6%，明年推约4000伙新盘，现金回笼路线清晰"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "blog": "日日賺錢錢-牛三",
+   "title": "投資心得 - 潘鐵珊 2026年12月11日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261211_01314829995.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "3396",
+     "name": "联想控股",
+     "type": "股票",
+     "act": "观点",
+     "price": 16.0,
+     "ptype": "目标价",
+     "view": "市净率仅0.44倍、AI布局未被定价，可分注吸纳，中线目标16元，跌破11元止蚀"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "blog": "日日賺錢錢-牛三",
+   "title": "鮮股落鑊 - 聞風至 2026年12月11日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261211_0712991486.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "83",
+     "name": "信和置业",
+     "type": "股票",
+     "act": "观点",
+     "price": 11.5,
+     "ptype": "目标价",
+     "view": "瑅海热销回笼资金，雙軌增長；建议10.3元关注，止蚀9.5元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月11日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261211.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "817",
+     "name": "中国金茂",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "前11月合同销售1036亿人民币，按年增2.9%；内房股随政策支持上涨"
+    },
+    {
+     "code": "1919",
+     "name": "中远海控",
+     "type": "股票",
+     "act": "观点",
+     "price": 17.8,
+     "ptype": "现价",
+     "view": "斥资约8337万回购471.4万股H股，回购价17.52至18.07元"
+    },
+    {
+     "code": "1024",
+     "name": "快手",
+     "type": "股票",
+     "act": "观点",
+     "price": 20.5,
+     "ptype": "现价",
+     "view": "当日涨1.7%，斥资约2988万回购145.5万股，价20.42至20.64"
     }
    ]
   },
