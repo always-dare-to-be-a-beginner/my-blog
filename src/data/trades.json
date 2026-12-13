@@ -1,5 +1,38 @@
 [
  {
+  "blogger": "James Wong on Money",
+  "date": "2026-12-14",
+  "action": "减持",
+  "name": "友邦",
+  "price": 74.85,
+  "qty": 600,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/293-20261212-2127.html",
+  "code": "1299",
+  "stock": "友邦保险"
+ },
+ {
+  "blogger": "James Wong on Money",
+  "date": "2026-12-14",
+  "action": "增持",
+  "name": "中銀香港",
+  "price": 43.88,
+  "qty": 1000,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/293-20261212-2127.html",
+  "code": "2388",
+  "stock": "中银香港"
+ },
+ {
+  "blogger": "James Wong on Money",
+  "date": "2026-12-14",
+  "action": "买入",
+  "name": "保利物業",
+  "price": 26.42,
+  "qty": 1600,
+  "link": "https://jameswongonmoney.blogspot.com/2026/12/293-20261212-2127.html",
+  "code": "6049",
+  "stock": "保利物业"
+ },
+ {
   "blogger": "執鞭之士",
   "date": "2026-12-11",
   "action": "增持",
