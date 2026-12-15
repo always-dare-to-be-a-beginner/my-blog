@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-15 05:04",
+ "updated": "2026-12-16 05:04",
  "rows": [
+  {
+   "day": "2026-12-16",
+   "blog": "市場先生自語",
+   "title": "匯控盈利飃46％為何股價仍大跌?管理層指引透出什麼訊號?市場先生為你拆解匯控三大隱憂!",
+   "link": "https://mrmarketofhk.blogspot.com/2026/12/46.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "盈利大增46%但股价大跌，管理层指引透出三大隐忧"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "blog": "Investment Moats",
+   "title": "Will My Stock Recover? The Honest Answer Is I Don’t Know",
+   "link": "https://investmentmoats.com/money/will-my-stock-recover/",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "银行股也会长期原地踏步，不能假设股票总会涨回来"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "blog": "阿B講股",
+   "title": "財經日誌(12月15日)",
+   "link": "https://richman1958.blogspot.com/2026/12/1215.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "跌1.05%，圣诞前市场冷清，是否值得买入难说"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "blog": "看山是山看水是水",
+   "title": "3983中海石油化學現價有吸納價值",
+   "link": "https://63806381.blogspot.com/2026/12/3983.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "3983",
+     "name": "中海石油化学",
+     "type": "股票",
+     "act": "买入",
+     "price": null,
+     "ptype": "",
+     "view": "甲醇二期扩产、剥离亏损子公司、现金充裕，股价低位可提前埋伏"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "blog": "看山是山看水是水",
+   "title": "飲牛奶同飲可樂哪個是剛需",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_978.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "506",
+     "name": "中国食品",
+     "type": "股票",
+     "act": "观点",
+     "price": 4.0,
+     "ptype": "现价",
+     "view": "手握可口可乐半壁专利市场，护城河深，4元附近股息4%仍可收息"
+    },
+    {
+     "code": "2319",
+     "name": "蒙牛乳业",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "股价升后股息率只剩2%多，已变低息股，牛奶有国策扶持"
+    }
+   ]
+  },
   {
    "day": "2026-12-15",
    "blog": "阿B講股",
@@ -74,6 +178,100 @@
      "price": 7.4,
      "ptype": "买入价",
      "view": "7.4买回此前8元沽出的短炒部分，等一号文件炒作再卖"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-15",
+   "blog": "鄉下仔亂買紀錄",
+   "title": "沽貨",
+   "link": "https://ystnewblog.blogspot.com/2026/12/blog-post.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "916",
+     "name": "龙源电力",
+     "type": "股票",
+     "act": "卖出",
+     "price": 5.26,
+     "ptype": "卖出价",
+     "view": "沽出30000股 @5.26，套现157800元"
+    },
+    {
+     "code": "1359",
+     "name": "中国信达",
+     "type": "股票",
+     "act": "卖出",
+     "price": 0.835,
+     "ptype": "卖出价",
+     "view": "沽出100000股 @0.835，套现83500元"
+    },
+    {
+     "code": "1516",
+     "name": "融创服务",
+     "type": "股票",
+     "act": "卖出",
+     "price": 0.61,
+     "ptype": "卖出价",
+     "view": "沽出120000股 @0.61，套现73200元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-15",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月15日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261215_01732148971.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "2382",
+     "name": "舜宇光学科技",
+     "type": "股票",
+     "act": "观点",
+     "price": 70.0,
+     "ptype": "目标价",
+     "view": "转型光学加AI平台，车载与AI光学双翼增长，阻力位70、支持位58"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-15",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月15日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261215_01295983281.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "7682",
+     "name": "保济元和",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "中成药龙头即将分拆上市，业务增长、派息吸引，投资者可留意"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-15",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月15日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261215.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "175",
+     "name": "吉利汽车",
+     "type": "股票",
+     "act": "观点",
+     "price": 14.75,
+     "ptype": "现价",
+     "view": "领克900L新车上市，股价连升三日，盘中最高涨超9%至14.75元，创11月9日以来新高"
     }
    ]
   },
