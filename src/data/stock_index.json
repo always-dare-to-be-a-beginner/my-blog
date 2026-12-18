@@ -1,6 +1,219 @@
 {
- "updated": "2026-12-18 05:04",
+ "updated": "2026-12-19 05:06",
  "rows": [
+  {
+   "day": "2026-12-19",
+   "blog": "阿B講股",
+   "title": "屈臣氏上市?",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_18.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1",
+     "name": "长和",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "屈臣氏传闻IPO，估值不低于1760亿，长和持75%约占市值55%"
+    },
+    {
+     "code": "16",
+     "name": "新鸿基地产",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "联同载通以33亿中标智轨系统，沿线地产发展权利好启德楼价"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "偉哥投資手札",
+   "title": "苦盡甘來",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/blog-post_18.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "6929",
+     "name": "业聚医疗",
+     "type": "股票",
+     "act": "持有",
+     "price": 6.17,
+     "ptype": "现价",
+     "view": "持股多年，大股东联手华平以7元私有化，作价合理，套利约13%"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "STUDENT SAYS 股海心經",
+   "title": "知足就常樂",
+   "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post_18.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "883",
+     "name": "中海油",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "列入高息仓，与大新、周生生合计占总仓95.5%"
+    },
+    {
+     "code": "440",
+     "name": "大新金融",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "高息仓重仓持有之一"
+    },
+    {
+     "code": "116",
+     "name": "周生生",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "高息仓重仓持有之一"
+    },
+    {
+     "code": "53",
+     "name": "国浩",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "综合投资控股公司，市账率约0.30，较易发吸引，仍持有"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "看山是山看水是水",
+   "title": "北水今天趁反彈狂沽指數ETF",
+   "link": "https://63806381.blogspot.com/2026/12/etf.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2800",
+     "name": "盈富基金",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "北水今日大幅净卖出，短炒赚1至2%就走，不敢长持"
+    },
+    {
+     "code": "2828",
+     "name": "恒生中国企业ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "北水净流出超120亿，只要钱不要货"
+    },
+    {
+     "code": "3033",
+     "name": "恒生科技ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "北水净流出居前，不停做T是其取胜之道"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "看山是山看水是水",
+   "title": "今早升市全靠中特估",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "883",
+     "name": "中海油",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "跌至20元出头股息率超7%，逢低反弹，大特价可短炒当提早收息"
+    },
+    {
+     "code": "939",
+     "name": "建设银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "升逾2%站上10元，南向连续净流入，高位不追，有特价别错过"
+    },
+    {
+     "code": "1398",
+     "name": "工商银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "中特估内银今早涨超2%，南向资金持续流入"
+    },
+    {
+     "code": "3988",
+     "name": "中国银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "内银股涨幅逾2%，属中特估高息股"
+    },
+    {
+     "code": "1024",
+     "name": "快手",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "因幽灵外卖被罚4.1亿，平台经济股互相内卷，买入如跳坑"
+    },
+    {
+     "code": "3437",
+     "name": "高息ETF",
+     "type": "高息ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "评论称每年派息约0.7元，上市3年派2.1元，股价低位也可收息"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "先求息，再求升",
+   "title": "[返工前落盤系列] 3466 恒生高息30 ETF",
+   "link": "https://poorbear234.blogspot.com/2026/12/3466-30-etf.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "3466",
+     "name": "恒生高息30ETF",
+     "type": "高息ETF",
+     "act": "买入",
+     "price": 18.25,
+     "ptype": "买入价",
+     "view": "买入750股@18.25"
+    }
+   ]
+  },
   {
    "day": "2026-12-18",
    "blog": "阿B講股",
@@ -81,6 +294,194 @@
      "price": 25.14,
      "ptype": "成本价",
      "view": "高追加仓防碎股，配股价21.82完成后均成本降至24.70"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "鄉下仔亂買紀錄",
+   "title": "完成",
+   "link": "https://ystnewblog.blogspot.com/2026/12/blog-post_18.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2318",
+     "name": "中国平安",
+     "type": "股票",
+     "act": "卖出",
+     "price": 49.96,
+     "ptype": "卖出价",
+     "view": "沽出4000股@49.96，套现19.98万"
+    },
+    {
+     "code": "968",
+     "name": "信义光能",
+     "type": "股票",
+     "act": "卖出",
+     "price": 1.76,
+     "ptype": "卖出价",
+     "view": "沽出40000股@1.76，套现7.04万"
+    },
+    {
+     "code": "17",
+     "name": "新世界发展",
+     "type": "股票",
+     "act": "卖出",
+     "price": 2.765,
+     "ptype": "卖出价",
+     "view": "沽出14000股@2.765，套现3.87万"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "Grassroots O2（領展商場巡視）",
+   "title": "[呎租] 領展vs房署 2026-11",
+   "link": "https://o2and00823.blogspot.com/2026/12/vs-2026-11.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "823",
+     "name": "领展",
+     "type": "REIT",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "比较2026年11月领展与房署的新租呎租（中标个案）"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261218_01626023238.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "697",
+     "name": "首程控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "回购加特别股息，宇树上市带来机器人投资价值释放，估值重心转向科技投资"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261218_01967835735.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "17",
+     "name": "新世界发展",
+     "type": "股票",
+     "act": "观点",
+     "price": 0.9,
+     "ptype": "现价",
+     "view": "小股东应投票支持1供11供股，否决将令银行展期失效、债务风险升"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261218_0638669484.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1579",
+     "name": "颐海国际",
+     "type": "股票",
+     "act": "买入",
+     "price": 18.0,
+     "ptype": "买入价",
+     "view": "B端与海外增长强、派息近94%，18元买入，目标21元，跌破16元止蚀"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "審計密探CIA - Bittermelon 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/cia-bittermelon-20261218.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "改按公允价值计交行权益，股东权益减85亿美元，但资本比率和派息能力不受影响"
+    },
+    {
+     "code": "3328",
+     "name": "交通银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "市帐率约0.63倍，市场给予折让；汇控持股改按市价入账，派息价值不变"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "鮮股落鑊 - 聞風至 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261218_01629395152.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "3690",
+     "name": "美团",
+     "type": "股票",
+     "act": "观点",
+     "price": 75.0,
+     "ptype": "目标价",
+     "view": "第3季扭亏、外卖竞争趋理性，候低65元附近关注，止蚀60元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月18日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261218_01833449154.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "780",
+     "name": "同程旅行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "市盈率约7倍处历史低位，股息率近3厘，增长转向度假与企业服务，值得关注"
+    },
+    {
+     "code": "9961",
+     "name": "携程集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "交通票务下跌但旅游度假增14%，估值处近5年低位，防御加结构增长"
     }
    ]
   },

@@ -1271,7 +1271,8 @@
   "link": "https://whipblogger.blogspot.com/2026/11/823-1038-1044-1997.html",
   "day": "2026-12-01",
   "seen": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-19"
   ]
  },
  {
@@ -1499,7 +1500,8 @@
   "seen": [
    "2026-12-03",
    "2026-12-05",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-19"
   ]
  },
  {
@@ -3905,7 +3907,8 @@
   "day": "2026-12-13",
   "seen": [
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-19"
   ]
  },
  {
@@ -5810,6 +5813,582 @@
   "day": "2026-12-18",
   "seen": [
    "2026-12-18"
+  ]
+ },
+ {
+  "yue": "出粮记",
+  "trad": "出糧記",
+  "jyutping": "ceot1 loeng4 gei3",
+  "mandarin": "发薪日记（此处指记录每月股息收入的系列文章）",
+  "note": "「出粮」是粤语“发工资”的说法，这里借指收到股息，如同发薪。",
+  "example": "对我而言，这也是持续记录「出粮记」的意义之一。",
+  "example_zh": "对我而言，这也是持续记录「出粮记」的意义之一。",
+  "feed": "口木药师的心富星程",
+  "title": "出粮记（美股11月）：好公司的本质，到底是什么？",
+  "link": "http://ytcinvest.blogspot.com/2026/12/us-investment-journal-november-2026.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "夺埋心水",
+  "trad": "奪埋心水",
+  "jyutping": "dyut6 maai4 sam1 seoi2",
+  "mandarin": "收起心水（心仪的标的）",
+  "note": "「心水」指心仪的选择或股票，「埋」表示一并、收拢；「奪」疑为「收」的笔误，此处按原文照录。",
+  "example": "或許大家都奪埋心水等過聖誕。",
+  "example_zh": "或许大家都收起心水（心仪的标的）等过圣诞。",
+  "feed": "阿B講股",
+  "title": "屈臣氏上市?",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "返工",
+  "trad": "返工",
+  "jyutping": "faan2 gung1",
+  "mandarin": "回去上班",
+  "note": "粤语里指去上班、回到工作岗位，普通话多说“上班”。",
+  "example": "無需返工後，每日都過得隨意，轉眼已經8個月，嘗試為自己建立一個可持續健康的日程。",
+  "example_zh": "无需再回去上班后，每天都过得随意，转眼已经8个月，尝试为自己建立一个可持续的健康日程。",
+  "feed": "佛法文章 (James Wong 投資日記)",
+  "title": "自由日程",
+  "link": "https://buddharticles.blogspot.com/2026/12/blog-post.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "街市买餸",
+  "trad": "街市買餸",
+  "jyutping": "gaai1 si5 maai5 sung3",
+  "mandarin": "去菜市场买菜",
+  "note": "“街市”指港式的菜市场，“餸”指佐饭的菜肴。",
+  "example": "10:30: 去街市買餸如有需要",
+  "example_zh": "10:30: 去菜市场买菜，如有需要",
+  "feed": "佛法文章 (James Wong 投資日記)",
+  "title": "自由日程",
+  "link": "https://buddharticles.blogspot.com/2026/12/blog-post.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "跌到很残",
+  "trad": "跌到很殘",
+  "jyutping": "dit3 dou3 han2 caan4",
+  "mandarin": "跌得很惨",
+  "note": "「残」在粤语口语中形容状态极差、惨淡，多用于股价或处境。",
+  "example": "我組合持有很多跌到很殘的中小型股, 期望2027年有更多類似業聚醫療的驚喜。",
+  "example_zh": "我的组合持有很多跌得很惨的中小型股，期望 2027 年有更多类似业聚医疗的惊喜。",
+  "feed": "偉哥投資手札",
+  "title": "苦盡甘來",
+  "link": "https://hkstockinvestment.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "引刀成一快",
+  "trad": "引刀成一快",
+  "jyutping": "jan5 dou1 sing4 jat1 faai3",
+  "mandarin": "快刀斩乱麻，干脆利落地处理",
+  "note": "粤语俗语，原指引刀自刎成就一快，常用来形容果断了结、不拖泥带水",
+  "example": "因此,Student下午引刀成一快,斬立決！",
+  "example_zh": "因此，Student 下午快刀斩乱麻，当机立断！",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "知足就常樂",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "斩立决",
+  "trad": "斬立決",
+  "jyutping": "zaam2 laap6 kyut3",
+  "mandarin": "当机立断、立刻了结",
+  "note": "本指立即处斩，粤语股评里常借来形容立刻卖出止蚀",
+  "example": "因此,Student下午引刀成一快,斬立決！",
+  "example_zh": "因此，Student 下午快刀斩乱麻，当机立断！",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "知足就常樂",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "冇信心",
+  "trad": "冇信心",
+  "jyutping": "mou5 seon3 sam1",
+  "mandarin": "没信心",
+  "note": "「冇」是粤语的否定词，相当于普通话的「没有」。",
+  "example": "理由: 冇信心！😓",
+  "example_zh": "理由：没信心！😓",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "又一敗作",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "走夹唔抖",
+  "trad": "走夾唔抖",
+  "jyutping": "zau2 gaap3 m4 dau2",
+  "mandarin": "走得干净利落、毫不拖泥带水",
+  "note": "形容撤离、离场时一次过走清，不拖延",
+  "example": "北水就走夾唔抖要錢唔要貨",
+  "example_zh": "北水就走得干净利落，只要钱不要货",
+  "feed": "看山是山看水是水",
+  "title": "北水今天趁反彈狂沽指數ETF",
+  "link": "https://63806381.blogspot.com/2026/12/etf.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "巴仙",
+  "trad": "巴仙",
+  "jyutping": "baa1 sin1",
+  "mandarin": "百分比（percent）",
+  "note": "英文 percent 的粤语音译",
+  "example": "都有10個8個巴仙執",
+  "example_zh": "也有8%至10%的收益",
+  "feed": "看山是山看水是水",
+  "title": "北水今天趁反彈狂沽指數ETF",
+  "link": "https://63806381.blogspot.com/2026/12/etf.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "输埋",
+  "trad": "輸埋",
+  "jyutping": "syu1 maai4",
+  "mandarin": "一并输掉",
+  "note": "「埋」表示连同、一并",
+  "example": "連機會成本都輸埋",
+  "example_zh": "连机会成本都一并输掉",
+  "feed": "看山是山看水是水",
+  "title": "北水今天趁反彈狂沽指數ETF",
+  "link": "https://63806381.blogspot.com/2026/12/etf.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "俾",
+  "trad": "俾",
+  "jyutping": "bei2",
+  "mandarin": "被；给",
+  "note": "粤语中表示被动的“被”，也可表示“给”",
+  "example": "人工智能的算力越來越強,就會俾黑客利用來做壞事",
+  "example_zh": "人工智能的算力越来越强，就会被黑客利用来做坏事",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "细行",
+  "trad": "細行",
+  "jyutping": "sai3 hong4",
+  "mandarin": "小型券商、小行",
+  "note": "“行”指行号、商行，“细”即小",
+  "example": "這類細行將會更難以經營",
+  "example_zh": "这类小型券商今后将更难经营",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "冇事",
+  "trad": "冇事",
+  "jyutping": "mou5 si6",
+  "mandarin": "没事",
+  "note": "冇＝没有",
+  "example": "大的也不一定會冇事",
+  "example_zh": "大的也不一定会没事",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "揸兜",
+  "trad": "揸兜",
+  "jyutping": "zaa1 dau1",
+  "mandarin": "持有（股票）",
+  "note": "揸＝握、持有；兜指口袋，引申为持仓",
+  "example": "大如揸兜一樣俾人攪",
+  "example_zh": "像大型的持有者一样被人折腾",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "俾人攪",
+  "trad": "俾人攪",
+  "jyutping": "bei2 jan4 gaau2",
+  "mandarin": "被人折腾、被人搞",
+  "note": "攪＝搞、折腾",
+  "example": "大如揸兜一樣俾人攪",
+  "example_zh": "像大型的持有者一样被人折腾",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "周不时",
+  "trad": "周不時",
+  "jyutping": "zau1 bat1 si4",
+  "mandarin": "时不时、经常",
+  "note": "表示频繁发生",
+  "example": "獅子銀行也周不時會暫時停頓",
+  "example_zh": "狮子银行也时不时会暂时停顿",
+  "feed": "看山是山看水是水",
+  "title": "澳洲超市遭黑客入侵,線上服務要明年初才能恢復",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_18.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "呢d",
+  "trad": "呢d",
+  "jyutping": "ni1 di1",
+  "mandarin": "这些",
+  "note": "「d」是「啲」的简写，「呢啲」即「这些」。",
+  "example": "快手呢d平台經濟股,物都做,視頻,遊戲,外賣等幾家鬥卷,蛋糕得一塊,大家互咬搶客,最大可能是一齊攬炒,冇贏家,打死一家,餘下的才可生存.",
+  "example_zh": "快手这些平台经济股，什么都做，视频、游戏、外卖等几家斗卷，蛋糕只有一块，大家互咬抢客，最大可能是一起同归于尽，没有赢家，打死一家，剩下的才可生存。",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "得一塊",
+  "trad": "得一塊",
+  "jyutping": "dak1 jat1 faai3",
+  "mandarin": "只有一块",
+  "note": "粤语「得」表示「只有」，如「得一个」即只有一个。",
+  "example": "蛋糕得一塊,大家互咬搶客",
+  "example_zh": "蛋糕只有一块，大家互咬抢客",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "攬炒",
+  "trad": "攬炒",
+  "jyutping": "laam2 caau2",
+  "mandarin": "同归于尽、一起玩完",
+  "note": "字面是抱着一起炒，比喻与对方两败俱伤、同归于尽。",
+  "example": "最大可能是一齊攬炒,冇贏家",
+  "example_zh": "最大可能是一起同归于尽，没有赢家",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "北水",
+  "trad": "北水",
+  "jyutping": "bak1 seoi2",
+  "mandarin": "南向资金（内地资金南下买港股）",
+  "note": "港股圈称来自北方（内地）的资金。",
+  "example": "北水過去3天更不停淨流入",
+  "example_zh": "南向资金过去3天更不停净流入",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "10蚊樓上",
+  "trad": "10蚊樓上",
+  "jyutping": "sap6 man1 lau4 soeng6",
+  "mandarin": "10港元以上",
+  "note": "「蚊」即「块」，「樓上」指高于某价位。",
+  "example": "939更在10蚊樓上",
+  "example_zh": "939更在10港元以上",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "20蚊頭",
+  "trad": "20蚊頭",
+  "jyutping": "ji6 sap6 man1 tau4",
+  "mandarin": "20港元出头",
+  "note": "「某某头」指刚过某个整数关口，略高一点。",
+  "example": "跌到20蚊頭,股息率就7厘樓上",
+  "example_zh": "跌到20港元出头，股息率就在7%以上",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "20個幾",
+  "trad": "20個幾",
+  "jyutping": "ji6 sap6 go3 gei2",
+  "mandarin": "20多块",
+  "note": "「個幾」表示整数后略多一点，即「多一点」。",
+  "example": "5天前大特價20個幾買入",
+  "example_zh": "5天前大特价20多块买入",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "食胡",
+  "trad": "食胡",
+  "jyutping": "sik6 wu4",
+  "mandarin": "稳赚、稳操胜券",
+  "note": "源自麻将「食糊」（胡牌），比喻稳稳赢钱。",
+  "example": "今天食胡都有7至8%收獲",
+  "example_zh": "今天稳赚都有7至8%的收获",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "咪走雞",
+  "trad": "咪走雞",
+  "jyutping": "mai5 zau2 gai1",
+  "mandarin": "别错过",
+  "note": "「咪」是「不要」，「走雞」指错失良机。",
+  "example": "有大特價就咪走雞短炒當提早收息",
+  "example_zh": "有大特价就别错过，短炒当作提早收息",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "講得啱",
+  "trad": "講得啱",
+  "jyutping": "gong2 dak1 ngaam1",
+  "mandarin": "说得对",
+  "note": "「啱」是「对、合适」。",
+  "example": "大師講得啱，能夠長期持有1隻股票穿越高低",
+  "example_zh": "大师讲得对，能够长期持有1只股票穿越高低",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "真係",
+  "trad": "真係",
+  "jyutping": "zan1 hai6",
+  "mandarin": "真是",
+  "note": "「係」即「是」。",
+  "example": "真係要好高本領",
+  "example_zh": "真是要很高的本领",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "出世",
+  "trad": "出世",
+  "jyutping": "ceot1 sai3",
+  "mandarin": "上市、问世",
+  "note": "字面是出生，这里指ETF上市。",
+  "example": "出世3年己派了2.1元息",
+  "example_zh": "上市3年已派了2.1元息",
+  "feed": "看山是山看水是水",
+  "title": "今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "心足",
+  "trad": "心足",
+  "jyutping": "sam1 zuk1",
+  "mandarin": "满足、知足",
+  "note": "表示心里满意、不再贪求。",
+  "example": "400元心足",
+  "example_zh": "400元就满足了",
+  "feed": "阿B講股",
+  "title": "留言：匯控為交通撇帳",
+  "link": "https://richman1958.blogspot.com/2026/12/blog-post_17.html?showComment=1797582178804#c1030787420116730718",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "小弟",
+  "trad": "小弟",
+  "jyutping": "siu2 dai6",
+  "mandarin": "我（谦称）",
+  "note": "男性自谦的第一人称说法。",
+  "example": "3983收$1.88,小弟卒之有賬面利潤了🙏😅",
+  "example_zh": "3983收于$1.88，我终于有账面利润了🙏😅",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "留言：又一敗作",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post.html?showComment=1797582087307#c8265129258776917755",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "卒之",
+  "trad": "卒之",
+  "jyutping": "zeot1 zi1",
+  "mandarin": "终于、最终",
+  "note": "多用于期待已久的事终于发生。",
+  "example": "3983收$1.88,小弟卒之有賬面利潤了🙏😅",
+  "example_zh": "3983收于$1.88，我终于有账面利润了🙏😅",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "留言：又一敗作",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post.html?showComment=1797582087307#c8265129258776917755",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "虎尾脚",
+  "trad": "虎尾腳",
+  "jyutping": "fu2 mei5 goek3",
+  "mandarin": "收盘前最后阶段",
+  "note": "指收市前的最后一段时间，此处为按语境的理解。",
+  "example": "116虎尾腳$12.81→$12.97(345,000股)🙏😅",
+  "example_zh": "116收盘前最后阶段$12.81→$12.97（345,000股）🙏😅",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "留言：又一敗作",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post.html?showComment=1797582087307#c8265129258776917755",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "蚊楼上",
+  "trad": "蚊樓上",
+  "jyutping": "man1 lau4 soeng6",
+  "mandarin": "块以上（价位在……元以上）",
+  "note": "「蚊」是港元「块」的口语说法；「楼上」指高于该价位。",
+  "example": "440收於40蚊樓上:$40.12👍👍",
+  "example_zh": "440收于40块以上：$40.12👍👍",
+  "feed": "STUDENT SAYS 股海心經",
+  "title": "留言：又一敗作",
+  "link": "https://08653642359616429957.blogspot.com/2026/12/blog-post.html?showComment=1797582087307#c8265129258776917755",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "啱",
+  "trad": "啱",
+  "jyutping": "ngaam1",
+  "mandarin": "对、正确",
+  "note": "「讲得啱」即说得对。",
+  "example": "大師講得啱，能夠長期持有1隻股票穿越高低，真係要好高本領，好似3437 這段時間正在低位但又看不出原因，持貨在手就知不是味兒, 真係要大師指點指點。",
+  "example_zh": "大师说得对，能够长期持有1只股票穿越高低，真的要很高的本领，好像3437这段时间正处在低位，但又看不出原因，货在手里就知道不是滋味，真的要大师指点指点。",
+  "feed": "看山是山看水是水",
+  "title": "留言：今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html?showComment=1797570454033#c7008707108954745930",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
+  ]
+ },
+ {
+  "yue": "唔够",
+  "trad": "唔夠",
+  "jyutping": "m4 gau3",
+  "mandarin": "不够",
+  "note": "「唔」即普通话「不」。",
+  "example": "3437有甚麼毛病？甚麼叫長期持有？要一買就升就不要買高息ETF？就算在最高位才去買3437,也虧不了多少,況且每年還有0.7元股息兜底,出世3年己派了2.1元息,我就感覺十分有滋有味,還嫌買得唔夠多.",
+  "example_zh": "3437有什么毛病？什么叫长期持有？要一买就涨才不要买高息ETF吗？就算在最高位才去买3437，也亏不了多少，况且每年还有0.7元股息兜底，上市3年已派了2.1元息，我就感觉十分有滋有味，还嫌买得不够多。",
+  "feed": "看山是山看水是水",
+  "title": "留言：今早升市全靠中特估",
+  "link": "https://63806381.blogspot.com/2026/12/blog-post_900.html?showComment=1797573733874#c7480659097177270315",
+  "day": "2026-12-19",
+  "seen": [
+   "2026-12-19"
   ]
  }
 ]
