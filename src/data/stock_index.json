@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-19 05:06",
+ "updated": "2026-12-20 05:02",
  "rows": [
+  {
+   "day": "2026-12-20",
+   "blog": "阿B講股",
+   "title": "候位補回阿里巴巴",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_19.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "type": "股票",
+     "act": "观点",
+     "price": 80.0,
+     "ptype": "买入价",
+     "view": "电商利润收缩、资本开支巨大，等跌至80港元以下补回1200股"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-20",
+   "blog": "看山是山看水是水",
+   "title": "ANT成為第8間市值超越2萬億美元的公司",
+   "link": "https://63806381.blogspot.com/2026/12/ant82.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "700",
+     "name": "腾讯控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "仅被提及为DeepSeek新一轮融资的民企投资者之一，无具体看法"
+    }
+   ]
+  },
   {
    "day": "2026-12-19",
    "blog": "阿B講股",
@@ -211,6 +249,62 @@
      "price": 18.25,
      "ptype": "买入价",
      "view": "买入750股@18.25"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "買股收股息",
+   "title": "【港股投資賺錢2026】商廈寒冬‼️太古地產竟逆市擲錢擴建太古坊？",
+   "link": "https://kpausingle.blogspot.com/2026/12/2026_01938846112.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1972",
+     "name": "太古地产",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "逆市扩建太古坊，单一业权、绿色规格、净负债率14%，2032年落成"
+    },
+    {
+     "code": "823",
+     "name": "领展房产基金",
+     "type": "REIT",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "商厦市道淡，领展斩缆亏损数十亿"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-19",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 陳政深 2026年12月19日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261219_0746851697.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "7682",
+     "name": "保济园和TCM",
+     "type": "股票",
+     "act": "买入",
+     "price": 1.8,
+     "ptype": "目标价",
+     "view": "最大中成药营运商，往绩PE不足10倍，可分段收集，跌穿1.05止蚀"
+    },
+    {
+     "code": "2161",
+     "name": "健倍苗苗",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "分拆保济园和TCM上市的母公司，仅作背景提及"
     }
    ]
   },
