@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-22 05:02",
+ "updated": "2026-12-23 05:03",
  "rows": [
+  {
+   "day": "2026-12-23",
+   "blog": "阿B講股",
+   "title": "市場充滿便宜貨",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_22.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1113",
+     "name": "长实集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "时隔4年首次投得沙田石门地皮，作价32.8亿，对地产界属正面消息"
+    },
+    {
+     "code": "2",
+     "name": "中电控股",
+     "type": "股票",
+     "act": "观点",
+     "price": 76.8,
+     "ptype": "现价",
+     "view": "贝莱德12月16日以均价约77.2元增持78.4万股，持股升至5.02%"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "偉哥投資手札",
+   "title": "私有化套利中伏?",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/blog-post_22.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1086",
+     "name": "好孩子国际",
+     "type": "股票",
+     "act": "观点",
+     "price": 1.275,
+     "ptype": "现价",
+     "view": "私有化价1.5元，现价折价15%，认为机构大概率不会否决"
+    },
+    {
+     "code": "6929",
+     "name": "业聚医疗",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "私有化折价14%，招商证券大举沽货，通过概率或稍低"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "看山是山看水是水",
+   "title": "差不多冬至一早一晚還是有雨",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_21.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "3983",
+     "name": "中海石化",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "今早卖出底仓外加仓短炒的部分，赚1%至3%就走"
+    },
+    {
+     "code": "3320",
+     "name": "华润医药",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "今早卖出底仓外加仓短炒的部分，做T降低成本"
+    },
+    {
+     "code": "107",
+     "name": "四川成渝高速",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "今早卖出底仓外加仓短炒的部分，做T降低成本"
+    }
+   ]
+  },
   {
    "day": "2026-12-22",
    "blog": "阿B講股",
@@ -17,6 +110,100 @@
      "price": null,
      "ptype": "",
      "view": "买盘成交；市账率0.22倍、股息率8.76%，减债为先，派息可维持"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "blog": "鄉下仔亂買紀錄",
+   "title": "入7500",
+   "link": "https://ystnewblog.blogspot.com/2026/12/7500.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "7500",
+     "name": "南方恒指反向",
+     "type": "其他ETF",
+     "act": "买入",
+     "price": 2.102,
+     "ptype": "买入价",
+     "view": "买入138000股@2.102，对冲恒指，跌破2元走人"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月22日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261222_032626558.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1066",
+     "name": "威高股份",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "H股全流通加回购，估值偏低，新升浪展开；上半年溢利降23%"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月22日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261222_01433623608.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "2696",
+     "name": "复宏汉霖",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "HLX43获FDA突破性疗法认定，阻力位60元、支持位48元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "blog": "日日賺錢錢-牛三",
+   "title": "選股情報 - 石鏡泉 2026年12月22日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261222.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1093",
+     "name": "石药集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "JMT101联合伊立替康治疗晚期结直肠癌Ⅲ期试验达主要终点，结果阳性"
+    },
+    {
+     "code": "175",
+     "name": "吉利汽车",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "与GAIL收购沃尔沃比利时公司股权，另以14.28亿元收购成都工厂资产"
+    },
+    {
+     "code": "95",
+     "name": "绿景中国地产",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "观塘海滨道物业被强制出售，作价27亿港元，属纾缓财务压力的一环"
     }
    ]
   },
@@ -708,6 +895,21 @@
      "price": null,
      "ptype": "",
      "view": "交通票务下跌但旅游度假增14%，估值处近5年低位，防御加结构增长"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "证券时报网(余胜良)/东方财富网",
+   "title": "性价比足够高 私有化来敲门",
+   "link": "https://finance.eastmoney.com/a/202612183959445856.html",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "6929",
+     "name": "业聚医疗",
+     "view": "把业聚医疗视为估值偏低、获溢价私有化的重估案例。"
     }
    ]
   },
