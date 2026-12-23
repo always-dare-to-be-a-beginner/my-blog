@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-23 05:03",
+ "updated": "2026-12-24 05:08",
  "rows": [
+  {
+   "day": "2026-12-24",
+   "blog": "市場先生自語",
+   "title": "買30年美國國債真是零風險?持有9年賬面竟未回本!破解美國國債零風險迷思!美債或香港電訊收息?2017年起計9年回報差一倍!九成人睇錯FedWatch!加25點機率不是34.5%而是95.4%!",
+   "link": "https://mrmarketofhk.blogspot.com/2026/12/30920179fedwatch25345954.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "6823",
+     "name": "香港电讯",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "与美债收息作比较，标题称9年回报差一倍（无正文）"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "阿B講股",
+   "title": "若然看好油價必買883",
+   "link": "https://richman1958.blogspot.com/2026/12/883.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "883",
+     "name": "中国海洋石油",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "看好油价易升难跌，业绩创新高、股息率近7%，具吸引力"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "偉哥投資手札",
+   "title": "私有化失敗的好孩子國際（01086）有沒有長線投資價值？",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/01086.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1086",
+     "name": "好孩子国际",
+     "type": "股票",
+     "act": "买入",
+     "price": 1.14,
+     "ptype": "成本价",
+     "view": "私有化失败后趁低增持，现持约0.8注，均价约1.14元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "執鞭之士",
+   "title": "求包養，會暖床！",
+   "link": "https://whipblogger.blogspot.com/2026/12/blog-post_24.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "9866",
+     "name": "蔚来",
+     "type": "股票",
+     "act": "观点",
+     "price": 21.26,
+     "ptype": "现价",
+     "view": "购入ES8后股价三个月跌约26%，公司赔本仍维持服务"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "看山是山看水是水",
+   "title": "東大點名包括soho中國潘石屹妻子潘張欣等五人補交離岸稅",
+   "link": "https://63806381.blogspot.com/2026/12/soho.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "410",
+     "name": "SOHO中国",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "潘张欣被点名补税；曾拟折价卖盘予黑石遭叫停"
+    }
+   ]
+  },
   {
    "day": "2026-12-23",
    "blog": "阿B講股",
@@ -91,6 +186,108 @@
      "price": null,
      "ptype": "",
      "view": "今早卖出底仓外加仓短炒的部分，做T降低成本"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "鄉下仔亂買紀錄",
+   "title": "沽7500",
+   "link": "https://ystnewblog.blogspot.com/2026/12/7500_01728496368.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "7500",
+     "name": "南方两倍做空恒指",
+     "type": "其他ETF",
+     "act": "卖出",
+     "price": 1.994,
+     "ptype": "卖出价",
+     "view": "沽出 138000 股 @1.994"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月23日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261223_0392915272.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "981",
+     "name": "中芯国际",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "订单或增，但设备出口与维护受限，短期不明朗"
+    },
+    {
+     "code": "1347",
+     "name": "华虹半导体",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "受美国设备管制困扰，生产能力受限，短期不明朗"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "日日賺錢錢-牛三",
+   "title": "勁一專欄 - 聰明錢 2026年12月23日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261223_01913031752.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "100",
+     "name": "MiniMax",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "M4模型发布后累涨超70%，重返开源第一梯队"
+    },
+    {
+     "code": "981",
+     "name": "中芯国际",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "AI基建融资疑虑下硬件股被减持，收跌约2.6%"
+    },
+    {
+     "code": "1347",
+     "name": "华虹半导体",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "受数据中心融资忧虑拖累，收跌约4.9%"
+    },
+    {
+     "code": "992",
+     "name": "联想集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "AI硬件链受融资忧虑冲击，急挫约8.2%"
+    },
+    {
+     "code": "2513",
+     "name": "智谱",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "大模型股表现抢眼，跑赢硬件股"
     }
    ]
   },
@@ -208,6 +405,36 @@
    ]
   },
   {
+   "day": "2026-12-22",
+   "blog": "TIKR（Wiltone Asuncion，Yahoo Finance 转载）",
+   "title": "NIO Just Gained 12% in a Month: Take Profits, or Buy More?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nio-just-gained-12-month-115113831.html",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9866",
+     "name": "蔚来",
+     "view": "暂不加仓也不卖出，等交付数据验证。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-22",
+   "blog": "Simply Wall St（Al Bentley）",
+   "title": "NIO (NIO) Could Be 65% Below Fair Value As New ET5 Touring Arrives",
+   "link": "https://simplywall.st/stocks/us/automobiles/nyse-nio/nio/news/nio-nio-could-be-65-below-fair-value-as-new-et5-touring-arri",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9866",
+     "name": "蔚来",
+     "view": "估值看法分歧，近期上涨更像短线反弹。"
+    }
+   ]
+  },
+  {
    "day": "2026-12-21",
    "blog": "富足之路",
    "title": "淺談華潤電力的售電量 (2026年12月20日)",
@@ -317,6 +544,21 @@
      "price": 2.7,
      "ptype": "现价",
      "view": "转型AI并发股收购特斯联49.6%股权，上半年盈利增2.1倍，发行价2.7元为起跑线，寄予厚望"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-21",
+   "blog": "明报财经网（李声扬专栏）",
+   "title": "李聲揚：好孩子倘私有化成功 立極壞先例",
+   "link": "https://finance.mingpao.com/fin/daily/20261221/1797785668802/%E6%9D%8E%E8%81%B2%E6%8F%9A-%E5%A5%BD%E5%AD%A9%E5%AD%90%E5%80%98%E7%A7%81%E6%9C%89%E5%8C%96%E6%88%90%E5%8A%9F-%E7%AB%8B%E6%A5%B5%E5%A3%9E%E5%85%88%E4%BE%8B",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "1086",
+     "name": "好孩子国际",
+     "view": "出价不吸引且对小股东差别对待，料大机会被否决；若通过将立坏先例。"
     }
    ]
   },
@@ -628,6 +870,21 @@
    ]
   },
   {
+   "day": "2026-12-19",
+   "blog": "24/7 Wall St.（David Moadel，Yahoo Finance",
+   "title": "Nio Is Up 8% This Week but Still Down 48% in 2026 Despite Surging Revenue. Can NIO Stock Hit Analysts’ $5 Target by 2028",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nio-8-week-still-down-195529326.html",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9866",
+     "name": "蔚来",
+     "view": "态度谨慎，建议下次财报确认毛利率前控制仓位。"
+    }
+   ]
+  },
+  {
    "day": "2026-12-18",
    "blog": "阿B講股",
    "title": "匯控為交通撇帳",
@@ -910,6 +1167,21 @@
      "code": "6929",
      "name": "业聚医疗",
      "view": "把业聚医疗视为估值偏低、获溢价私有化的重估案例。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "blog": "无綫新闻（股评人植耀輝观点）",
+   "title": "專家股份策略追蹤｜推介香港電訊6823穩陣之選　看好貓眼娛樂1896",
+   "link": "https://news.tvb.com/tc/1212565-%E5%B0%88%E5%AE%B6%E8%82%A1%E4%BB%BD%E7%AD%96%E7%95%A5%E8%BF%BD%E8%B9%A4%E6%8E%A8%E4%BB%8B%E9%A6%99%E6%B8%AF%E9%9B%BB%E8%A8%8A6823%E7%A9%A9%E9%99%A3%E4%B9%8B%E9%81%B8%E7%9C%8B%E5%A5%BD%E8%B2%93%E7%9C%BC%E5%A8%9B%E6%A8%821896",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "6823",
+     "name": "香港电讯",
+     "view": "息率近7厘且业务稳，12.04元买入，目标13.5元，止蚀11元"
     }
    ]
   },
