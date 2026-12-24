@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-24 05:08",
+ "updated": "2026-12-25 05:07",
  "rows": [
+  {
+   "day": "2026-12-25",
+   "blog": "富足之路",
+   "title": "京能清潔能源-收到可再生能源發電補貼的公告 (2026年12月24日)",
+   "link": "https://road-to-rich-life.blogspot.com/2026/12/20261224.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "579",
+     "name": "京能清洁能源",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "补贴回款49.71亿元，改善现金流，派息更有保障，继续持有"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "blog": "阿B講股",
+   "title": "財經日誌12月24日",
+   "link": "https://richman1958.blogspot.com/2026/12/1224.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "83",
+     "name": "信和置业",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "合组财团26.88亿元中标市建局项目，显示大型地产商看好前景"
+    },
+    {
+     "code": "1113",
+     "name": "长实集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "32.08亿元投得沙田官地，看好前景，但言楼市复苏尚早"
+    },
+    {
+     "code": "41",
+     "name": "鹰君",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "与信和合组财团中标土瓜湾项目，属对前景投信心票"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "blog": "糊涂投资网",
+   "title": "糊涂投资组合2026年度报告",
+   "link": "https://tengkhan.blogspot.com/2026/12/2026.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2318",
+     "name": "中国平安",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "主力持仓亏损最多；营运利润仍增8.3%，继续守候派息"
+    },
+    {
+     "code": "2016",
+     "name": "浙商银行",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "微赚且相对稳健，看息差、资产质量与派息，利率下行是风险"
+    },
+    {
+     "code": "579",
+     "name": "京能清洁能源",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "微赚，现金流稳定可防御，需盯电价、资本开支和负债"
+    }
+   ]
+  },
   {
    "day": "2026-12-24",
    "blog": "市場先生自語",
@@ -93,6 +186,137 @@
      "price": null,
      "ptype": "",
      "view": "潘张欣被点名补税；曾拟折价卖盘予黑石遭叫停"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 郭家耀 2026年12月24日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261224_0876933050.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "3986",
+     "name": "兆易创新",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "芯片短缺忧虑降温，弱势或持续"
+    },
+    {
+     "code": "6680",
+     "name": "金力永磁",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "稀土反制题材受关注，宜短炒，勿重仓过长假"
+    },
+    {
+     "code": "769",
+     "name": "中国稀土",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "战略价值或提升，但变数多，宜短炒"
+    },
+    {
+     "code": "3993",
+     "name": "洛阳钼业",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "或受惠战略价值提升，宜短炒，避免重仓过节"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月24日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261224_01218279913.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "7225",
+     "name": "港交所科技100两倍做多ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "看好板块可借杠杆捕捉行情，震荡市长持有损耗"
+    },
+    {
+     "code": "7525",
+     "name": "港交所科技100两倍做空ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "预期回调时可捕捉跌幅或对冲，须控制仓位"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月24日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261224_01354490751.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "905",
+     "name": "胡桃资本",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "控股权易手、换班加8合1合股有炒味，仅宜小注投机"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "日日賺錢錢-牛三",
+   "title": "鮮股落鑊 - 聞風至 2026年12月24日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261224_01371039154.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1548",
+     "name": "金斯瑞生物科技",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "AIDD业务料翻倍，中长期看好，可候低收集"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "日日賺錢錢-牛三",
+   "title": "勁一專欄 - 聰明錢 2026年12月24日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261224.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "9878",
+     "name": "汇通达网络",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "持续回购、盈利改善，新业务有望带来价值重估"
     }
    ]
   },
@@ -288,6 +512,36 @@
      "price": null,
      "ptype": "",
      "view": "大模型股表现抢眼，跑赢硬件股"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "痴根大通 JP Treegun 金融大解密（Substack）",
+   "title": "長實 32 億買沙田石門地，風水好唔好？南山北水好格局，門口卻有天橋、五百米外有四萬龕位，開則如何解決？",
+   "link": "https://jptreegun.substack.com/p/32",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "1113",
+     "name": "长实集团",
+     "view": "评长实32亿投得石门地的风水与布局；付费墙内，未见股票观点。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "明報財經網·專家觀點（金利豐證券）",
+   "title": "中國平安短線走勢料改善",
+   "link": "https://finance.mingpao.com/fin/columnist1463481138946/20261223/1798019307533/%E4%B8%AD%E5%9C%8B%E5%B9%B3%E5%AE%89%E7%9F%AD%E7%B7%9A%E8%B5%B0%E5%8B%A2%E6%96%99%E6%94%B9%E5%96%84",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2318",
+     "name": "中国平安",
+     "view": "短线料改善，50港元下可吸纳，阻力55元，守47.7元续持"
     }
    ]
   },
