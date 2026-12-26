@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26 05:03",
+ "updated": "2026-12-27 05:03",
  "rows": [
+  {
+   "day": "2026-12-27",
+   "blog": "阿B講股",
+   "title": "調研京東集團",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_26.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "9618",
+     "name": "京东集团",
+     "type": "股票",
+     "act": "观点",
+     "price": 107.2,
+     "ptype": "现价",
+     "view": "扭亏且子公司权益加现金超市值，但现金流恶化、负债创新高"
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "blog": "市場先生自語",
@@ -636,6 +655,21 @@
      "code": "2318",
      "name": "中国平安",
      "view": "短线料改善，50港元下可吸纳，阻力55元，守47.7元续持"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "blog": "Simply Wall St（Mitch Lawler）",
+   "title": "JD.com (JD) Stock May Be Undervalued As Dreame Funding Raises Questions",
+   "link": "https://simplywall.st/stocks/us/retail/nasdaq-jd/jdcom/news/jdcom-jd-stock-may-be-undervalued-as-dreame-funding-raises-q",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9618",
+     "name": "京东集团",
+     "view": "市盈率约15倍显低估，但要看追觅等投入能否变成盈利。"
     }
    ]
   },
@@ -5923,16 +5957,6 @@
    "price": 25.54,
    "qty": 2000,
    "link": "https://jameswongonmoney.blogspot.com/2026/07/273-20260725-1986.html"
-  },
-  {
-   "day": "2026-06-29",
-   "blog": "執鞭之士",
-   "code": "7500",
-   "name": "南方恒生科技ETF",
-   "act": "清仓",
-   "price": 2.068,
-   "qty": null,
-   "link": "https://whipblogger.blogspot.com/2026/07/7500hk-11.html"
   }
  ]
 }
