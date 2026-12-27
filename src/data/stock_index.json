@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-27 05:03",
+ "updated": "2026-12-28 05:03",
  "rows": [
+  {
+   "day": "2026-12-28",
+   "blog": "阿B講股",
+   "title": "淺談希慎興業",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_27.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "14",
+     "name": "希慎兴业",
+     "type": "股票",
+     "act": "观点",
+     "price": 14.9,
+     "ptype": "现价",
+     "view": "市账率0.23倍、息率逾7.24%，但持有十年连息仍亏16.5%"
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "blog": "阿B講股",
@@ -17,6 +36,25 @@
      "price": 107.2,
      "ptype": "现价",
      "view": "扭亏且子公司权益加现金超市值，但现金流恶化、负债创新高"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "blog": "Grassroots O2（領展商場巡視）",
+   "title": "[領展商場] 德田廣場 @2026-12-27",
+   "link": "https://o2and00823.blogspot.com/2026/12/2026-12-27.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "823",
+     "name": "领展",
+     "type": "REIT",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "巡视德田广场：年收及估值连跌，部分铺位招租、清货"
     }
    ]
   },
