@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-28 05:03",
+ "updated": "2026-12-29 05:05",
  "rows": [
+  {
+   "day": "2026-12-29",
+   "blog": "阿B講股",
+   "title": "聖誕鐘買匯豐?",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_28.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "5",
+     "name": "汇丰控股",
+     "type": "股票",
+     "act": "观点",
+     "price": 123.0,
+     "ptype": "现价",
+     "view": "坏账、网安开支及英国暴利税等利空，股价是否反映见仁见智"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "看山是山看水是水",
+   "title": "央國企逆市持續上升",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_27.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2230",
+     "name": "羚邦集团",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "假期前沽出短炒增持部分获利，底仓未卖"
+    },
+    {
+     "code": "107",
+     "name": "四川成渝高速公路",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "假期前沽出短炒增持部分获利，底仓未卖"
+    },
+    {
+     "code": "3983",
+     "name": "中海石油化学",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "假期前沽出短炒增持部分获利，底仓未卖"
+    },
+    {
+     "code": "38",
+     "name": "第一拖拉机股份",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "增持部分未沽，再涨5至10%或许才卖"
+    },
+    {
+     "code": "257",
+     "name": "光大环境",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "增持部分未沽，再涨5至10%或许才卖"
+    }
+   ]
+  },
   {
    "day": "2026-12-28",
    "blog": "阿B講股",
@@ -17,6 +91,91 @@
      "price": 14.9,
      "ptype": "现价",
      "view": "市账率0.23倍、息率逾7.24%，但持有十年连息仍亏16.5%"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "鄉下仔亂買紀錄",
+   "title": "入762",
+   "link": "https://ystnewblog.blogspot.com/2026/12/762.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "762",
+     "name": "中国联通",
+     "type": "股票",
+     "act": "买入",
+     "price": 5.15,
+     "ptype": "买入价",
+     "view": "买入54000股@5.15，涉资278100元，余现金7000元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 李偉傑 2026年12月28日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261228_01451975787.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "2057",
+     "name": "中通快递",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "被约谈后股价稳定，待整顿明朗或消息淡化再考虑买入"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月28日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261228_01376690681.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1651",
+     "name": "津上机床中国",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "盈利强增、持续回购，受惠AI液冷及机器人，看好"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "日日賺錢錢-牛三",
+   "title": "談財經 - 胡孟青 2026年12月28日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261228_0469756453.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "1",
+     "name": "长和",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "Cenovus收购增产，出海眼光与执行力获肯定"
+    },
+    {
+     "code": "1038",
+     "name": "长江基建集团",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "约1700亿元售UKPN获奖，营运改造与释放价值出色"
     }
    ]
   },
@@ -5899,25 +6058,6 @@
    "blog": "看山是山看水是水",
    "title": "豪門没落曼狗泥足深陷",
    "link": "https://63806381.blogspot.com/2026/11/blog-post_28.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-28",
-   "blog": "看山是山看水是水",
-   "title": "上證50下月轉成份股如入Al股",
-   "link": "https://63806381.blogspot.com/2026/11/50al.html",
    "src": "watch",
    "note": "",
    "stocks": [
