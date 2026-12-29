@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-29 05:05",
+ "updated": "2026-12-30 05:09",
  "rows": [
+  {
+   "day": "2026-12-30",
+   "blog": "偉哥投資手札",
+   "title": "跟進三宗要約套利近況",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/blog-post_29.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "6929",
+     "name": "业聚医疗",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "参与私有化套利；深创投等大股东是否同意仍是变数"
+    },
+    {
+     "code": "1521",
+     "name": "方达控股",
+     "type": "股票",
+     "act": "持有",
+     "price": 2.17,
+     "ptype": "现价",
+     "view": "私有化价最高可达2.65元，折让仍大，持有等表决"
+    },
+    {
+     "code": "1905",
+     "name": "海通恒信",
+     "type": "股票",
+     "act": "持有",
+     "price": 1.59,
+     "ptype": "目标价",
+     "view": "部分要约大概率27年首季落实，合理价可达1.59元"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "看山是山看水是水",
+   "title": "第一拖拉機又出27年提質增效回報2.0版",
+   "link": "https://63806381.blogspot.com/2026/12/2720.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "38",
+     "name": "第一拖拉机股份",
+     "type": "股票",
+     "act": "持有",
+     "price": 8.0,
+     "ptype": "现价",
+     "view": "短炒增持部分盈利不足10%暂不沽，负成本股收息"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "看山是山看水是水",
+   "title": "另一妖股2272厦門科拓",
+   "link": "https://63806381.blogspot.com/2026/12/2272.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2272",
+     "name": "厦门科拓",
+     "type": "股票",
+     "act": "观点",
+     "price": 395.0,
+     "ptype": "现价",
+     "view": "妖股，月余暴涨10倍后回落，禁售期内易被舞弄"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "看山是山看水是水",
+   "title": "北水今天狂掃内銀不知是否内險在増持",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_566.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1288",
+     "name": "农业银行",
+     "type": "股票",
+     "act": "观点",
+     "price": 6.79,
+     "ptype": "买入价",
+     "view": "平保持H股25.1%，只要不沽，股价难跌"
+    },
+    {
+     "code": "2723",
+     "name": "2723（文中未写名称）",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "妖股连日暴跌，PE仍上千倍，炒作如庞氏骗局"
+    },
+    {
+     "code": "939",
+     "name": "建设银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "北水净买入6.19亿，相信是内地险资和机构"
+    },
+    {
+     "code": "1398",
+     "name": "工商银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "北水净买入3.97亿，相信是内地险资和机构"
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "blog": "阿B講股",
@@ -72,6 +193,63 @@
      "price": null,
      "ptype": "",
      "view": "增持部分未沽，再涨5至10%或许才卖"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "Grassroots O2（領展商場巡視）",
+   "title": "華貴坊 @2026-12-29",
+   "link": "https://o2and00823.blogspot.com/2026/12/2026-12-29.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "823",
+     "name": "领展",
+     "type": "REIT",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "巡视华贵坊商场，记录现有租户及旧铺位"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月29日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261229_01803513879.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "124",
+     "name": "粤海置地",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "首三季扭亏，市账率仅0.16倍，值得关注"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "日日賺錢錢-牛三",
+   "title": "專家點評 - 鄧聲興 2026年12月29日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261229_0813110535.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "728",
+     "name": "中国电信",
+     "type": "股票",
+     "act": "观点",
+     "price": 5.0,
+     "ptype": "目标价",
+     "view": "AI业务高增、股息支撑，可中线配置，阻力5元"
     }
    ]
   },
@@ -176,6 +354,21 @@
      "price": null,
      "ptype": "",
      "view": "约1700亿元售UKPN获奖，营运改造与释放价值出色"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "虎嗅（硅基观察Pro／硅基君）",
+   "title": "4天暴涨341%，转头一天狂跌43%，港股的AI妖股现原形了",
+   "link": "https://m.huxiu.com/article/4917755.html",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2723",
+     "name": "2723（文中未写名称）",
+     "view": "看空：暴涨靠极小流通盘和AI概念，基本面支撑不足"
     }
    ]
   },
@@ -405,6 +598,21 @@
    ]
   },
   {
+   "day": "2026-12-25",
+   "blog": "21经济网（览富财经网）",
+   "title": "海外AI炒作热潮涌向港股，深演智能为何率先大涨？",
+   "link": "https://www.21jingji.com/article/20261225/herald/40bb2b40251e00084fb9062c6d6fd758.html",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2723",
+     "name": "2723（文中未写名称）",
+     "view": "中性：海外AI情绪带动上涨，估值能否匹配基本面待检验"
+    }
+   ]
+  },
+  {
    "day": "2026-12-24",
    "blog": "市場先生自語",
    "title": "買30年美國國債真是零風險?持有9年賬面竟未回本!破解美國國債零風險迷思!美債或香港電訊收息?2017年起計9年回報差一倍!九成人睇錯FedWatch!加25點機率不是34.5%而是95.4%!",
@@ -627,6 +835,21 @@
      "price": null,
      "ptype": "",
      "view": "持续回购、盈利改善，新业务有望带来价值重估"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "blog": "搜狐号“热闻瞭望台”",
+   "title": "港股AI应用股狂飙！深演智能单日暴涨19%，2026年AI落地元年真来了？",
+   "link": "https://www.sohu.com/a/1119111102_122066679",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2723",
+     "name": "2723（文中未写名称）",
+     "view": "看多：认为上涨有订单、营收和复购支撑，并非纯炒概念"
     }
    ]
   },
@@ -5808,267 +6031,6 @@
      "price": 81.4,
      "ptype": "买入价",
      "view": "月供买入24股@81.4，累计回报+4.96%"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "阿B講股",
-   "title": "信和置業實而不華",
-   "link": "https://richman1958.blogspot.com/2026/11/blog-post_29.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "83",
-     "name": "信和置业",
-     "type": "股票",
-     "act": "观点",
-     "price": 10.24,
-     "ptype": "现价",
-     "view": "折让净资产43.6%，净现金充裕可撑十年股息，股息率5.66%，值得关注"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "James Wong on Money",
-   "title": "收息組合每週快噏 (290) (2026.11.21 -- 第2106日)",
-   "link": "https://jameswongonmoney.blogspot.com/2026/11/290-20261121-2106.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "1113",
-     "name": "长实集团",
-     "type": "股票",
-     "act": "买入",
-     "price": 7.4,
-     "ptype": "买入价",
-     "view": "买入5000股 @7.4，预计息率7.7%"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "偉哥投資手札",
-   "title": "12月股票期權倉",
-   "link": "https://hkstockinvestment.blogspot.com/2026/11/12.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "288",
-     "name": "万洲国际",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "6.5 covered call将被行权，12月再卖7.25C"
-    },
-    {
-     "code": "2259",
-     "name": "紫金黄金国际",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "115 short put将被行权，12月改沽145 covered call"
-    },
-    {
-     "code": "9926",
-     "name": "康方生物",
-     "type": "股票",
-     "act": "买入",
-     "price": null,
-     "ptype": "",
-     "view": "80 short put被行权接货，因股价大跌注码仍约半注"
-    },
-    {
-     "code": "2513",
-     "name": "智谱",
-     "type": "股票",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "看淡AI概念股，沽出大量超价外Call（行权价550至1100）"
-    },
-    {
-     "code": "2020",
-     "name": "安踏体育",
-     "type": "股票",
-     "act": "卖出",
-     "price": 80.0,
-     "ptype": "卖出价",
-     "view": "80 covered call将被行权，股票被叫走"
-    },
-    {
-     "code": "836",
-     "name": "华润电力",
-     "type": "股票",
-     "act": "卖出",
-     "price": 19.0,
-     "ptype": "卖出价",
-     "view": "19 covered call将被行权，股票被叫走"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "偉哥投資手札",
-   "title": "又到Risk-off時間",
-   "link": "https://hkstockinvestment.blogspot.com/2026/11/risk-off.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "1521",
-     "name": "方達控股",
-     "type": "股票",
-     "act": "买入",
-     "price": 2.07,
-     "ptype": "买入价",
-     "view": "增持私有化套利仓位 @2.07，注码增至半注"
-    },
-    {
-     "code": "1905",
-     "name": "海伦司",
-     "type": "股票",
-     "act": "买入",
-     "price": 1.26,
-     "ptype": "买入价",
-     "view": "收集1/3注做要约套利，均价1.26"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "偉哥投資手札",
-   "title": "業績前的恐慌",
-   "link": "https://hkstockinvestment.blogspot.com/2026/11/blog-post_25.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "1982",
-     "name": "南旋控股",
-     "type": "股票",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "业绩倒退但好过预期，5.2倍市盈率、股息率14.7%，估值已反映利淡"
-    },
-    {
-     "code": "2633",
-     "name": "雅各臣科研制药",
-     "type": "股票",
-     "act": "观点",
-     "price": 0.88,
-     "ptype": "现价",
-     "view": "中期业绩稳健，市盈率约6倍、股息率10%，股价应有反弹空间"
-    },
-    {
-     "code": "2161",
-     "name": "健倍苗苗",
-     "type": "股票",
-     "act": "观点",
-     "price": 1.495,
-     "ptype": "现价",
-     "view": "股价较高位跌逾50%，下周一公布业绩或有惊喜"
-    },
-    {
-     "code": "780",
-     "name": "同程旅行",
-     "type": "股票",
-     "act": "观点",
-     "price": 9.915,
-     "ptype": "现价",
-     "view": "增长放缓，预期市盈率不足8倍，需行业恢复高增长才能扭转估值"
-    },
-    {
-     "code": "9961",
-     "name": "携程集团",
-     "type": "股票",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "行业龙头，股价调整幅度与同程相若，只获个位数市盈率"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "偉哥投資手札",
-   "title": "半新股解禁系列 - 智譜 (02513)",
-   "link": "https://hkstockinvestment.blogspot.com/2026/11/02513.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "2513",
-     "name": "智谱",
-     "type": "股票",
-     "act": "观点",
-     "price": 359.8,
-     "ptype": "现价",
-     "view": "估值昂贵，1.883亿股低成本旧股1月解禁，看淡并打算解禁前沽空"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "Stockresearch18",
-   "title": "天德地產26-27年上半年業績",
-   "link": "https://stockresearch18.blogspot.com/2026/11/26-27_01629583367.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "460",
-     "name": "天德地产",
-     "type": "股票",
-     "act": "观点",
-     "price": 1.99,
-     "ptype": "现价",
-     "view": "国际广场出租率升至82.8%，租金收入微降1%，预计下半年业绩改善，股息率约7%"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "Grassroots O2（領展商場巡視）",
-   "title": "[領展商場] 環翠商場 @2026-11-29",
-   "link": "https://o2and00823.blogspot.com/2026/11/2026-11-29.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "823",
-     "name": "领展房产基金",
-     "type": "REIT",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "环翠商场年收5120万、估值跌至10.4亿，部分铺位空置"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-29",
-   "blog": "看山是山看水是水",
-   "title": "豪門没落曼狗泥足深陷",
-   "link": "https://63806381.blogspot.com/2026/11/blog-post_28.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
     }
    ]
   }
