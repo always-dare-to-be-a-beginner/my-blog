@@ -1,6 +1,291 @@
 {
- "updated": "2026-12-30 05:09",
+ "updated": "2026-12-31 05:09",
  "rows": [
+  {
+   "day": "2026-12-31",
+   "blog": "阿B講股",
+   "title": "自由現金流",
+   "link": "https://richman1958.blogspot.com/2026/12/blog-post_30.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "1766",
+     "name": "中国中车",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "港股通自由现金流指数第一大权重，占11.4%"
+    },
+    {
+     "code": "857",
+     "name": "中国石油股份",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "2025年自由现金流1201亿元人民币，规模居前"
+    },
+    {
+     "code": "941",
+     "name": "中国移动",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "2025年自由现金流820亿元人民币，规模居前"
+    },
+    {
+     "code": "700",
+     "name": "腾讯控股",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "最近一季自由现金流为负691亿元人民币"
+    },
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "最近一季自由现金流为负344.7亿元人民币"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "blog": "偉哥投資手札",
+   "title": "1月股票期權倉",
+   "link": "https://hkstockinvestment.blogspot.com/2026/12/1.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2513",
+     "name": "智谱",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "认为AI股见大顶，卖出900、990深度价外Call"
+    },
+    {
+     "code": "3308",
+     "name": "中际旭创",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "认为AI股见大顶，卖出900、920深度价外Call"
+    },
+    {
+     "code": "9903",
+     "name": "天数智芯",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "认为AI股见大顶，卖出60、95深度价外Call"
+    },
+    {
+     "code": "6862",
+     "name": "海底捞",
+     "type": "股票",
+     "act": "卖出",
+     "price": null,
+     "ptype": "",
+     "view": "10.5、11备兑Call料被行权，沽一半持股剩1/4仓"
+    },
+    {
+     "code": "9926",
+     "name": "康方生物",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "72.5 Call与加卖77.5 Put抵销，仓位不变"
+    },
+    {
+     "code": "941",
+     "name": "中国移动",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "1月持80备兑Call，另卖出77.5 Put"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "blog": "看山是山看水是水",
+   "title": "北水今天買貨冰火兩重天",
+   "link": "https://63806381.blogspot.com/2026/12/blog-post_30.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "2723",
+     "name": "深演智能",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "连日暴跌仍获南向散户越跌越买，博反弹风险大"
+    },
+    {
+     "code": "3317",
+     "name": "迅策",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "半新妖股单日跌54%，南向资金仍在买入"
+    },
+    {
+     "code": "1288",
+     "name": "农业银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "南向资金净买入6.83亿元居首，股价创新高"
+    },
+    {
+     "code": "939",
+     "name": "建设银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "南向资金净买入4.85亿元，股价创历史新高"
+    },
+    {
+     "code": "2513",
+     "name": "智谱",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "遭南向资金抛售，大跌拖累恒生科技指数"
+    },
+    {
+     "code": "883",
+     "name": "中国海洋石油",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "南向流出逾5亿元，视为中特估做T的常态"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "blog": "看山是山看水是水",
+   "title": "6198青島港創歷史新高",
+   "link": "https://63806381.blogspot.com/2026/12/6198.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "6198",
+     "name": "青岛港",
+     "type": "股票",
+     "act": "持有",
+     "price": 9.0,
+     "ptype": "现价",
+     "view": "持有极少量收息，破9元股息率仅4%，不加仓"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "blog": "看山是山看水是水",
+   "title": "4大内銀有特價時段原來都可以短炒做T",
+   "link": "https://63806381.blogspot.com/2026/12/4t.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "939",
+     "name": "建设银行",
+     "type": "股票",
+     "act": "观点",
+     "price": 10.6,
+     "ptype": "现价",
+     "view": "10元以下买入可做T获利，低位买入者续收息"
+    },
+    {
+     "code": "1398",
+     "name": "工商银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "现价8元多，内银特价时段买入可短炒做T"
+    },
+    {
+     "code": "1288",
+     "name": "农业银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "现价7元多，内银特价时段买入可短炒做T"
+    },
+    {
+     "code": "3988",
+     "name": "中国银行",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "现价6元多，内银特价时段买入可短炒做T"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "blog": "看山是山看水是水",
+   "title": "3320華潤醫藥已突破上行區域",
+   "link": "https://63806381.blogspot.com/2026/12/3320_01131113565.html",
+   "src": "main",
+   "note": "",
+   "stocks": [
+    {
+     "code": "3320",
+     "name": "华润医药",
+     "type": "股票",
+     "act": "持有",
+     "price": 4.8,
+     "ptype": "现价",
+     "view": "突破4.8元，停止区间做T，持底仓等大升"
+    },
+    {
+     "code": "257",
+     "name": "光大环境",
+     "type": "股票",
+     "act": "持有",
+     "price": 6.0,
+     "ptype": "目标价",
+     "view": "短炒加仓部分续持，料数月内升至6元"
+    },
+    {
+     "code": "38",
+     "name": "第一拖拉机股份",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "短炒仓位多持一阵，赚够才走"
+    }
+   ]
+  },
   {
    "day": "2026-12-30",
    "blog": "偉哥投資手札",
@@ -119,6 +404,162 @@
      "price": null,
      "ptype": "",
      "view": "北水净买入3.97亿，相信是内地险资和机构"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "日日賺錢錢-牛三",
+   "title": "天下第一倉 - 高山行 2026年12月30日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261230_0423405818.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "2666",
+     "name": "环球医疗",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "市盈率不足4倍、息率7厘多，被大幅低估"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "日日賺錢錢-牛三",
+   "title": "勁一專欄 - 聰明錢 2026年12月30日",
+   "link": "https://waitbull3.blogspot.com/2026/12/20261230_01870254976.html",
+   "src": "watch",
+   "note": "报章专栏转载",
+   "stocks": [
+    {
+     "code": "3759",
+     "name": "康龙化成",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "一体化CRO、后端CDMO增长强劲，AI加快研发可受惠，可多留意"
+    },
+    {
+     "code": "2359",
+     "name": "药明康德",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "研发生产外包覆盖广，关注新订单增速与产能释放"
+    },
+    {
+     "code": "2269",
+     "name": "药明生物",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "聚焦生物药开发生产服务，属外包供给端，值得留意"
+    },
+    {
+     "code": "2268",
+     "name": "药明合联",
+     "type": "股票",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "专注ADC外包，关注订单及项目商业化进展"
+    },
+    {
+     "code": "3069",
+     "name": "华夏恒生生物科技ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "想大包围布局生物医疗CRO板块可选此ETF"
+    },
+    {
+     "code": "3174",
+     "name": "南方东英恒生生物科技ETF",
+     "type": "其他ETF",
+     "act": "观点",
+     "price": null,
+     "ptype": "",
+     "view": "想大包围布局生物医疗CRO板块可选此ETF"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "挪亞方舟打造計劃",
+   "title": "2026 年結 - 挪亞方舟打造計劃",
+   "link": "https://iammonks.blogspot.com/2026/12/2026_01029980173.html",
+   "src": "watch",
+   "note": "",
+   "stocks": [
+    {
+     "code": "215",
+     "name": "和记电讯香港",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "仍是最重仓，暂找不到替代，但担心大股东令自己受损"
+    },
+    {
+     "code": "517",
+     "name": "中远海运国际",
+     "type": "股票",
+     "act": "持有",
+     "price": null,
+     "ptype": "",
+     "view": "年尾与其他高息股突然爆发，令组合回血"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "KuCoin News（作者：狗哥）",
+   "title": "Today, Hong Kong’s AI giants, Zhipu and MiniMax, fell 12% an",
+   "link": "https://www.kucoin.com/news/insight/ZHIPU/6b3547cd6fa8e60007656826",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2513",
+     "name": "智谱",
+     "view": "下跌主因是解禁抛压而非基本面突变，解禁期过前不宜买入。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "Flamer Journal (Substack)",
+   "title": "Mainland Money Went to the Bank and Left Tech on the Curb",
+   "link": "https://flamerjournal.substack.com/p/mainland-money-went-to-the-bank-and",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "1288",
+     "name": "农业银行",
+     "view": "视农行如票息递增的永续债且有固定买盘，但提示股价近高位等风险"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "blog": "The Motley Fool / Rick Munarriz",
+   "title": "3 Stocks Down 30% or More That Can Rebound in 2027",
+   "link": "https://www.fool.com/investing/2026/12/30/3-stocks-down-30-or-more-that-can-rebound-in-2027/",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "view": "看好2027年反弹，云业务增长强劲，但AI投入仍需兑现利润。"
     }
    ]
   },
@@ -254,6 +695,66 @@
    ]
   },
   {
+   "day": "2026-12-29",
+   "blog": "Seeking Alpha / Juxtaposed Ideas",
+   "title": "Alibaba: Suffers AI Success As Quick Commerce Headwinds Lift - Contrarian Buy",
+   "link": "https://seekingalpha.com/article/4980888-alibaba-suffers-ai-success-as-quick-commerce-headwinds-lift-contrarian-buy",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "view": "逆向买入：即时零售拖累减轻、AI云加速，目标价154.10美元。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "TickDB Research",
+   "title": "芯片法案吓不倒大资金(12.29)：NVDA看涨潮与阿里反买",
+   "link": "https://tickdb.ai/blog/market-analysis/%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E5%90%93%E4%B8%8D%E5%80%92%E5%A4%A7%E8%B5%84%E9%87%911229nvda%E7%9C%8B%E6%B6%A8%E6%BD%AE%E4%B8%8E%E9%98%BF%E9%87%8C%E5%8F%8D%E4%B9%B0-my8ve514",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "9988",
+     "name": "阿里巴巴",
+     "view": "股价下跌但大单净买入，解读为机构左侧承接。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "Flamer Journal (Substack)",
+   "title": "The Law Nobody Wanted to Sign, and Hong Kong Sold Anyway",
+   "link": "https://flamerjournal.substack.com/p/the-law-nobody-wanted-to-sign-and",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "3308",
+     "name": "中际旭创",
+     "view": "试探性看多为潜在大牛股，忧美国禁令及现金转化偏弱。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "blog": "财华社（作者飞鱼，搜狐转载）",
+   "title": "【百强透视】又站在光里？“光模块一哥”中际旭创（03308.HK）反弹近7%",
+   "link": "https://www.sohu.com/a/1121539019_121059119",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "3308",
+     "name": "中际旭创",
+     "view": "若客户接受光模块涨价，收益料体现在2027年，但尚无公司指引。"
+    }
+   ]
+  },
+  {
    "day": "2026-12-28",
    "blog": "阿B講股",
    "title": "淺談希慎興業",
@@ -373,6 +874,66 @@
    ]
   },
   {
+   "day": "2026-12-28",
+   "blog": "The Inference（Vincent Jiang）",
+   "title": "Zhipu AI's Hong Kong shares fell 19.3% to HK$380 on Monday.",
+   "link": "https://theinference.org/article/z-ai-fell-as-much-as-19-on-december-28-and-178-million-locked-shares-come-free-on-january-7",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2513",
+     "name": "智谱",
+     "view": "估值依赖未经审计的ARR，1月解禁将检验其成色。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "Startup Fortune（Judith Murphy）",
+   "title": "Zhipu and MiniMax shares trade more than 80% below their 2026 highs",
+   "link": "https://startupfortune.com/zhipu-and-minimax-shares-trade-more-than-80-below-their-2026-highs/",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "2513",
+     "name": "智谱",
+     "view": "大跌反映投资者对成本更挑剔，配股、毛利率下滑和亏损扩大是因素。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "星島頭條／朱紅",
+   "title": "朱紅 - 騰訊窄幅靠穩 博「20037」",
+   "link": "https://www.stheadline.com/opinion/3652464/%E6%9C%B1%E7%B4%85-%E9%A8%B0%E8%A8%8A%E7%AA%84%E5%B9%85%E9%9D%A0%E7%A9%A9-%E5%8D%9A20037-%E7%AA%A9%E8%BC%AA%E7%86%B1%E7%82%92%E7%89%B9%E5%8D%80",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "700",
+     "name": "腾讯控股",
+     "view": "股价在359港元附近整固；看好可选认购证20037，看淡选认沽证19733。"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "blog": "Flamer Journal (Substack)",
+   "title": "Hong Kong Rallied 3%, but Mainland Money Walked Out the Other Door",
+   "link": "https://flamerjournal.substack.com/p/hong-kong-rallied-3-but-mainland",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "3308",
+     "name": "中际旭创",
+     "view": "估值便宜但订单存疑，看多仅为假设；砍单或毛利率低于45%则放弃。"
+    }
+   ]
+  },
+  {
    "day": "2026-12-27",
    "blog": "阿B講股",
    "title": "調研京東集團",
@@ -407,6 +968,21 @@
      "price": null,
      "ptype": "",
      "view": "巡视德田广场：年收及估值连跌，部分铺位招租、清货"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "blog": "CarrioResearch (Substack)",
+   "title": "AI Usage Is Soaring. Why Are Some Optics Forecasts Coming Down?",
+   "link": "https://carrio6.substack.com/p/ai-usage-is-soaring-why-are-some",
+   "src": "web",
+   "note": "网络搜索",
+   "stocks": [
+    {
+     "code": "3308",
+     "name": "中际旭创",
+     "view": "客户下调预测不等于砍单，应先看新产线回报是否受损。"
     }
    ]
   },
@@ -5493,544 +6069,6 @@
      "code": "9888",
      "name": "百度集团",
      "view": "看好，目标价102港元；PB仅0.5倍、净现金充裕，12月10日董事会或议首次派息。"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "James Wong on Money",
-   "title": "收息組合每週快噏 (291) (2026.11.28 -- 第2113日)",
-   "link": "https://jameswongonmoney.blogspot.com/2026/11/291-20261128-2113.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "6823",
-     "name": "香港电讯",
-     "type": "股票",
-     "act": "卖出",
-     "price": 12.53,
-     "ptype": "卖出价",
-     "view": "减持 2000 股 @12.53，预计息率 6.7%"
-    },
-    {
-     "code": "215",
-     "name": "和电香港",
-     "type": "股票",
-     "act": "买入",
-     "price": 1.085,
-     "ptype": "买入价",
-     "view": "增持 24000 股 @1.085，预计息率 6.9%"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "執鞭之士",
-   "title": "新世界（00017）：宣告供股首個交易日所見所聞",
-   "link": "https://whipblogger.blogspot.com/2026/11/00017.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "17",
-     "name": "新世界发展",
-     "type": "股票",
-     "act": "观点",
-     "price": 2.885,
-     "ptype": "现价",
-     "view": "1配11 折让配股后复牌，收 2.885 暴跌 40.76%，成交激增，主要是现货抛售"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "執鞭之士",
-   "title": "財富傳承完美示範「股東 - 財富歸零」",
-   "link": "https://whipblogger.blogspot.com/2026/11/blog-post_16.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "17",
-     "name": "新世界发展",
-     "type": "股票",
-     "act": "观点",
-     "price": 2.7,
-     "ptype": "现价",
-     "view": "多次配股抽水、1配11 摊薄严重，小股东财富蒸发，手上无货并劝勿碰"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "STE's Stocks Investing Journey（新加坡）",
-   "title": "Portfolio & Dividend Update ( 28th Nov 2026 )",
-   "link": "https://stestocksinvestingjourney.blogspot.com/2026/11/portfolio-dividend-update-28th-nov-2026.html",
-   "src": "main",
-   "note": "",
-   "stocks": [
-    {
-     "code": "2318",
-     "name": "中国平安",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "持仓股息贡献第二大，今年收股息约13,458元"
-    },
-    {
-     "code": "2388",
-     "name": "中银香港",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "十大股息贡献者之一，今年收股息约7,200多元"
-    },
-    {
-     "code": "517",
-     "name": "中远海运国际",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "十大股息贡献者之一，今年收股息约7,200多元"
-    },
-    {
-     "code": "280",
-     "name": "景福集团",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "持仓中今年最后一家宣布派息的公司，公告于昨日发布"
-    },
-    {
-     "code": "883",
-     "name": "中国海洋石油",
-     "type": "股票",
-     "act": "持有",
-     "price": null,
-     "ptype": "",
-     "view": "列入十大股息贡献者，能源板块的稳定派息来源"
-    },
-    {
-     "code": "626",
-     "name": "公共金融",
-     "type": "股票",
-     "act": "卖出",
-     "price": null,
-     "ptype": "",
-     "view": "私有化后已清仓"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "鄉下仔亂買紀錄",
-   "title": "26年12月倉",
-   "link": "https://ystnewblog.blogspot.com/2026/11/2612.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "762",
-     "name": "中国联通",
-     "type": "股票",
-     "act": "买入",
-     "price": 5.345,
-     "ptype": "买入价",
-     "view": "淡仓没信心，卖出另一只后转入联通 @5.345"
-    },
-    {
-     "code": "2318",
-     "name": "中国平安",
-     "type": "股票",
-     "act": "买入",
-     "price": null,
-     "ptype": "",
-     "view": "加入收息的平安，现时组合只剩两间公司"
-    },
-    {
-     "code": "17",
-     "name": "新世界发展",
-     "type": "股票",
-     "act": "观点",
-     "price": 1.0,
-     "ptype": "目标价",
-     "view": "等待跌到一蚊以下才有机会入货"
-    },
-    {
-     "code": "1030",
-     "name": "新城发展",
-     "type": "股票",
-     "act": "持有",
-     "price": 2.22,
-     "ptype": "成本价",
-     "view": "持有6万股，成本2.22"
-    },
-    {
-     "code": "1359",
-     "name": "中国信达",
-     "type": "股票",
-     "act": "持有",
-     "price": 1.13,
-     "ptype": "成本价",
-     "view": "持有10万股，成本1.13"
-    },
-    {
-     "code": "916",
-     "name": "龙源电力",
-     "type": "股票",
-     "act": "持有",
-     "price": 6.66,
-     "ptype": "成本价",
-     "view": "持有3万股，成本6.66"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "日日賺錢錢-牛三",
-   "title": "選股情報 - 石鏡泉 2026年11月30日",
-   "link": "https://waitbull3.blogspot.com/2026/11/20261130_01761235844.html",
-   "src": "watch",
-   "note": "报章专栏转载",
-   "stocks": [
-    {
-     "code": "6855",
-     "name": "亚盛医药",
-     "type": "股票",
-     "act": "买入",
-     "price": 29.5,
-     "ptype": "买入价",
-     "view": "双引擎商业化，两款药纳入医保；建议29.5买入，目标32/34，止蚀28"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "日日賺錢錢-牛三",
-   "title": "選股情報 - 石鏡泉 2026年11月30日",
-   "link": "https://waitbull3.blogspot.com/2026/11/20261130_0810677415.html",
-   "src": "watch",
-   "note": "报章专栏转载",
-   "stocks": [
-    {
-     "code": "300",
-     "name": "美的集团",
-     "type": "股票",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "市盈率约14倍、股息率4.9厘，不宜追价，待回调分段吸纳"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "日日賺錢錢-牛三",
-   "title": "專家點評 - 李偉傑 2026年11月30日",
-   "link": "https://waitbull3.blogspot.com/2026/11/20261130_01003756837.html",
-   "src": "watch",
-   "note": "报章专栏转载",
-   "stocks": [
-    {
-     "code": "3690",
-     "name": "美团",
-     "type": "股票",
-     "act": "观点",
-     "price": 70.0,
-     "ptype": "现价",
-     "view": "Q3扭亏，价格战告一段落，69至70元阻力待消化，中长线看好"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "日日賺錢錢-牛三",
-   "title": "天下第一倉 - 高山行 2026年11月30日",
-   "link": "https://waitbull3.blogspot.com/2026/11/20261130_0928287423.html",
-   "src": "watch",
-   "note": "报章专栏转载",
-   "stocks": [
-    {
-     "code": "807",
-     "name": "上海实业环境",
-     "type": "股票",
-     "act": "观点",
-     "price": null,
-     "ptype": "",
-     "view": "污水处理业务稳健，市账率0.239倍、市盈率4倍、息率6厘多，估值折让大，近期升势或有资金入场"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "看山是山看水是水",
-   "title": "SMMT盤前大升76%康方生物明天會否大升",
-   "link": "https://63806381.blogspot.com/2026/11/smmt76.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "看山是山看水是水",
-   "title": "大A今天不是一日遊有5千隻股份上升",
-   "link": "https://63806381.blogspot.com/2026/11/a5.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "看山是山看水是水",
-   "title": "1-10月央國企收入減3.2%但盈利增1.3%",
-   "link": "https://63806381.blogspot.com/2026/11/1-103213.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "看山是山看水是水",
-   "title": "133招商中國基金又大升",
-   "link": "https://63806381.blogspot.com/2026/11/133.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "3320",
-     "name": "华润医药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.0,
-     "ptype": "现价",
-     "view": "控股东阿阿胶、三九等，市值被低估，5元是强支持位，决定不再做差价、长线埋伏"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "先求息，再求升",
-   "title": "【記錄】2026年12月份檢視",
-   "link": "https://poorbear234.blogspot.com/2026/11/202612.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "2800",
-     "name": "盈富基金",
-     "type": "其他ETF",
-     "act": "买入",
-     "price": 23.0,
-     "ptype": "现价",
-     "view": "12月继续月供盈富，持仓回报约持平"
-    },
-    {
-     "code": "941",
-     "name": "中国移动",
-     "type": "股票",
-     "act": "持有",
-     "price": 77.45,
-     "ptype": "现价",
-     "view": "两个仓位均持有，回报分别约+59.5%、+76.4%"
-    },
-    {
-     "code": "939",
-     "name": "建设银行",
-     "type": "股票",
-     "act": "持有",
-     "price": 10.17,
-     "ptype": "现价",
-     "view": "两个仓位均持有，回报分别约+105.6%、+137.1%"
-    },
-    {
-     "code": "3466",
-     "name": "恒生高息ETF",
-     "type": "高息ETF",
-     "act": "持有",
-     "price": 18.32,
-     "ptype": "现价",
-     "view": "持有，目前账面回报约-9.0%"
-    },
-    {
-     "code": "3145",
-     "name": "华夏亚洲高息ETF",
-     "type": "高息ETF",
-     "act": "持有",
-     "price": 12.99,
-     "ptype": "现价",
-     "view": "持有，目前账面回报约-10.0%"
-    },
-    {
-     "code": "3110",
-     "name": "GX高息ETF",
-     "type": "高息ETF",
-     "act": "持有",
-     "price": 28.86,
-     "ptype": "现价",
-     "view": "持有，目前账面回报约+26.1%"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "財務自由馬拉松",
-   "title": "投資組合(2026/11)",
-   "link": "https://financialfreedommarathon.blogspot.com/2026/11/202611.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "6823",
-     "name": "香港电讯",
-     "type": "股票",
-     "act": "持有",
-     "price": 12.21,
-     "ptype": "现价",
-     "view": "持有4万股，为组合最大持仓，市值约48.8万"
-    },
-    {
-     "code": "941",
-     "name": "中国移动",
-     "type": "股票",
-     "act": "持有",
-     "price": 77.45,
-     "ptype": "现价",
-     "view": "持有5000股，市值约38.7万"
-    },
-    {
-     "code": "1113",
-     "name": "长实集团",
-     "type": "股票",
-     "act": "持有",
-     "price": 49.28,
-     "ptype": "现价",
-     "view": "持有7500股，市值约37万"
-    },
-    {
-     "code": "1",
-     "name": "长和",
-     "type": "股票",
-     "act": "持有",
-     "price": 65.5,
-     "ptype": "现价",
-     "view": "持有5000股，市值约32.8万"
-    },
-    {
-     "code": "1177",
-     "name": "中国生物制药",
-     "type": "股票",
-     "act": "持有",
-     "price": 5.875,
-     "ptype": "现价",
-     "view": "持有3万股，市值约17.6万"
-    },
-    {
-     "code": "12",
-     "name": "恒基地产",
-     "type": "股票",
-     "act": "持有",
-     "price": 28.68,
-     "ptype": "现价",
-     "view": "持有5664股，市值约16.2万"
-    }
-   ]
-  },
-  {
-   "day": "2026-11-30",
-   "blog": "財務自由馬拉松",
-   "title": "月供股票第11期(2026/11)",
-   "link": "https://financialfreedommarathon.blogspot.com/2026/11/11202611.html",
-   "src": "watch",
-   "note": "",
-   "stocks": [
-    {
-     "code": "823",
-     "name": "领展",
-     "type": "REIT",
-     "act": "买入",
-     "price": 40.28,
-     "ptype": "买入价",
-     "view": "月供买入49股@40.28，累计回报+9.14%，派息1.2725未发"
-    },
-    {
-     "code": "5",
-     "name": "汇丰控股",
-     "type": "股票",
-     "act": "买入",
-     "price": 141.4,
-     "ptype": "买入价",
-     "view": "月供买入17股@141.4，累计亏损7.15%"
-    },
-    {
-     "code": "1038",
-     "name": "长江基建",
-     "type": "股票",
-     "act": "买入",
-     "price": 72.2,
-     "ptype": "买入价",
-     "view": "月供买入27股@72.2，累计回报+10.79%最佳"
-    },
-    {
-     "code": "2388",
-     "name": "中银香港",
-     "type": "股票",
-     "act": "买入",
-     "price": 51.4,
-     "ptype": "买入价",
-     "view": "月供买入38股@51.4，派息每股0.29"
-    },
-    {
-     "code": "1299",
-     "name": "友邦保险",
-     "type": "股票",
-     "act": "买入",
-     "price": 79.1,
-     "ptype": "买入价",
-     "view": "月供买入25股@79.1，累计亏损4.52%"
-    },
-    {
-     "code": "2",
-     "name": "中电控股",
-     "type": "股票",
-     "act": "买入",
-     "price": 81.4,
-     "ptype": "买入价",
-     "view": "月供买入24股@81.4，累计回报+4.96%"
     }
    ]
   }
